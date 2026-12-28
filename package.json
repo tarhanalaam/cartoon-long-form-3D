@@ -1,0 +1,26 @@
+{
+  "name": "cartoon-3d-series",
+  "private": true,
+  "description": "Node side of the cartoon-3d-series pipeline (SKILL.md): the Remotion subtitle and phone overlay, and drawing the character cards.",
+  "license": "MIT",
+  "scripts": {
+    "studio": "remotion studio scripts/remotion/index.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.552"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.2",
+    "esbuild": "0.28.1",
+    "typescript": "5.8.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

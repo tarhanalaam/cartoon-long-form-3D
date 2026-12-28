@@ -1,0 +1,765 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>video_1 · voice review</title><style>
+:root{--bg:#14161a;--pn:#1d2026;--ln:#2c3039;--tx:#e8e6e1;--mu:#9aa0a8}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 "Segoe UI",system-ui,sans-serif}
+main{max-width:1280px;margin:0 auto;padding:28px 22px 90px}h1{margin:0 0 4px;font-size:26px}.sub{color:var(--mu);margin:0 0 18px}
+.bar{display:flex;gap:12px;margin-bottom:16px;align-items:center}.bar div{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:10px 14px}
+.bar b{font-size:20px;display:block}.bar span{color:var(--mu);font-size:12px}
+table{width:100%;border-collapse:collapse;background:var(--pn);border-radius:12px;overflow:hidden}
+td{padding:8px 10px;border-top:1px solid var(--ln);vertical-align:top}tr.sc td{background:#23262e;color:#c9ccd2;font-weight:600}
+tr.flagged td{background:#2a2020}.id{color:var(--mu);font:12px monospace;width:46px}.k{color:var(--mu);font-size:12px}
+.tx{margin-top:2px;font-size:15px}.th{font-style:italic}.tag{color:#8fa8ff;font-style:normal;font-weight:600}
+.hd{color:var(--mu);font-size:12px;margin-top:3px}.ch{color:#c7a96b;font-size:12px}.fl{color:#ff9b9b;font-size:12px}
+audio{width:250px;height:32px}.du{color:var(--mu);font-size:12px}.nt{width:140px;background:#171a1f;border:1px solid var(--ln);color:var(--tx);border-radius:6px;padding:4px 6px;margin-top:4px}
+#out{position:fixed;left:0;right:0;bottom:0;background:#0f1114ee;border-top:1px solid var(--ln);padding:10px 22px;display:flex;gap:12px;align-items:center}
+#out textarea{flex:1;height:38px;background:#171a1f;color:var(--tx);border:1px solid var(--ln);border-radius:6px;font:12px monospace}
+button{background:#6c8cff;color:#fff;border:0;border-radius:6px;padding:8px 12px;cursor:pointer}
+</style></head><body><main><h1>video_1 · voice review</h1>
+<p class="sub">Every line in script order: its tag, what whisper heard, and any flag. Clips are trimmed and sped up 1.1× (pitch kept).
+Tick "retake" on any line to redo; the box at the bottom collects them.</p>
+<div class="bar"><div><b>183/183</b><span>lines cut</span></div><div><b>4</b><span>flagged by the check</span></div>
+<div><b>8.8 min</b><span>of speech after the speed-up</span></div>
+<div><label><input type="checkbox" id="only"> show flagged only</label></div><div><button id="all">play from the top</button></div></div>
+<table><tr class="sc"><td colspan="5"># 1 hallway, night: Ben wakes on the floor; Jen and Rosie are afraid of him; the premise lands</td></tr><tr class="ln" data-id="1_1"><td class="id">1_1</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[groggy]</span> Ugh… my head. <span class="tag">[confused]</span> Why am I on the floor?</div>
+<div class="hd">heard: Ugh, my head. Why am I on the floor?</div></td>
+<td><audio controls preload="none" src="lines/1_1.wav"></audio><div class="du">3.40 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln flagged" data-id="1_2"><td class="id">1_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[uneasy]</span> This isn&#x27;t my hallway. And that&#x27;s a hole in the wall. A fist-sized hole.</div>
+<div class="hd">heard: This isn&#x27;t my hallway. And that&#x27;s a hole in the wall. fist -sized hole.</div></td>
+<td><audio controls preload="none" src="lines/1_2.wav"></audio><div class="du">4.68 s · ben_thoughts_1</div></td><td><div class="fl">missing: a</div></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_3"><td class="id">1_3</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[frightened]</span> He&#x27;s awake. Oh no. He&#x27;s awake.</div>
+<div class="hd">heard: He&#x27;s awake. Oh no, he&#x27;s awake!</div></td>
+<td><audio controls preload="none" src="lines/1_3.wav"></audio><div class="du">3.01 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_4"><td class="id">1_4</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[whispers]</span> Mommy… is Daddy mad again?</div>
+<div class="hd">heard: Mommy, is daddy mad again?</div></td>
+<td><audio controls preload="none" src="lines/1_4.wav"></audio><div class="du">2.42 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_5"><td class="id">1_5</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[whispers]</span> Behind me, Rosie. Stay behind me.</div>
+<div class="hd">heard: Behind me Rosie stay behind me</div></td>
+<td><audio controls preload="none" src="lines/1_5.wav"></audio><div class="du">2.54 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_6"><td class="id">1_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[confused]</span> Daddy? Ma&#x27;am, I think there&#x27;s been a mistake…</div>
+<div class="hd">heard: Daddy? Ma I think there&#x27;s been a mistake,</div><div class="ch">maam -&gt; ma am</div></td>
+<td><audio controls preload="none" src="lines/1_6.wav"></audio><div class="du">3.10 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_7"><td class="id">1_7</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[startled]</span> Wait. Why did she just flinch?</div>
+<div class="hd">heard: Wait, why did she just flinch?</div></td>
+<td><audio controls preload="none" src="lines/1_7.wav"></audio><div class="du">1.77 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_8"><td class="id">1_8</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[trembling voice]</span> Don&#x27;t look at his hands. Don&#x27;t say a word.</div>
+<div class="hd">heard: Don&#x27;t look at his hands. Don&#x27;t say a word.</div></td>
+<td><audio controls preload="none" src="lines/1_8.wav"></audio><div class="du">2.89 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_9"><td class="id">1_9</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[bitterly]</span> He put his fist through that wall three nights ago. Next time, it won&#x27;t be the wall.</div>
+<div class="hd">heard: He put his fist through that wall three nights ago. Next time, it won&#x27;t be the wall.</div></td>
+<td><audio controls preload="none" src="lines/1_9.wav"></audio><div class="du">4.42 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_10"><td class="id">1_10</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[frightened]</span> Rosie&#x27;s shaking. She heard all of it. Again.</div>
+<div class="hd">heard: Rosie&#x27;s shaking. She heard all of it. Again,</div></td>
+<td><audio controls preload="none" src="lines/1_10.wav"></audio><div class="du">3.19 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_11"><td class="id">1_11</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[stunned]</span> Yesterday I was Ben. Thirty-one. I fix engines, and I&#x27;ve never had a drink in my life.</div>
+<div class="hd">heard: Yesterday, I was Ben. 31, I fix engines and I&#x27;ve never had a drink in my life.</div></td>
+<td><audio controls preload="none" src="lines/1_11.wav"></audio><div class="du">5.44 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_12"><td class="id">1_12</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[shaky breath]</span> So why does my mouth taste like a bar floor?</div>
+<div class="hd">heard: So why does my mouth taste like a bar floor?</div></td>
+<td><audio controls preload="none" src="lines/1_12.wav"></audio><div class="du">2.89 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_13"><td class="id">1_13</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[shocked]</span> That&#x27;s not my face.</div>
+<div class="hd">heard: That&#x27;s not my face!</div></td>
+<td><audio controls preload="none" src="lines/1_13.wav"></audio><div class="du">1.10 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_14"><td class="id">1_14</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[horrified]</span> Big. Tired. Red eyes. I&#x27;m inside another man&#x27;s body.</div>
+<div class="hd">heard: Big. Tired. Red eyes. I&#x27;m inside another man&#x27;s body.</div></td>
+<td><audio controls preload="none" src="lines/1_14.wav"></audio><div class="du">4.37 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_15"><td class="id">1_15</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[carefully]</span> Frank. I&#x27;m putting her to bed. Please… not tonight.</div>
+<div class="hd">heard: Frank. I&#x27;m putting her to bed Please, not tonight.</div></td>
+<td><audio controls preload="none" src="lines/1_15.wav"></audio><div class="du">3.96 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_16"><td class="id">1_16</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[quietly]</span> Frank. She&#x27;s scared of Frank. <span class="tag">[voice breaking]</span> And I&#x27;m Frank.</div>
+<div class="hd">heard: Frank. She&#x27;s scared of Frank. And I&#x27;m Frank!</div></td>
+<td><audio controls preload="none" src="lines/1_16.wav"></audio><div class="du">3.68 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_17"><td class="id">1_17</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[ashamed]</span> I know that look. My mom wore it for twenty years.</div>
+<div class="hd">heard: I know that look. My mom wore it for 20 years.</div></td>
+<td><audio controls preload="none" src="lines/1_17.wav"></audio><div class="du">2.87 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="1_18"><td class="id">1_18</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[devastated]</span> I&#x27;m him. I&#x27;m the man my father was.</div>
+<div class="hd">heard: I&#x27;m him. I&#x27;m the man my father was.</div></td>
+<td><audio controls preload="none" src="lines/1_18.wav"></audio><div class="du">2.61 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 2 kitchen, night: the house tells Frank&#x27;s story</td></tr><tr class="ln" data-id="2_1"><td class="id">2_1</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[uneasy]</span> Okay. Breathe. Look around.</div>
+<div class="hd">heard: Okay, breathe. Look around.</div></td>
+<td><audio controls preload="none" src="lines/2_1.wav"></audio><div class="du">2.28 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="2_2"><td class="id">2_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[grim]</span> A hole in the wall.</div>
+<div class="hd">heard: A hole in the wall.</div></td>
+<td><audio controls preload="none" src="lines/2_2.wav"></audio><div class="du">1.06 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="2_3"><td class="id">2_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[disgusted]</span> Bottles hidden behind the cereal, right where a kid reaches every morning.</div>
+<div class="hd">heard: Bottles hidden behind the cereal, right where a kid reaches every morning.</div></td>
+<td><audio controls preload="none" src="lines/2_3.wav"></audio><div class="du">3.34 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="2_4"><td class="id">2_4</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[tense]</span> And a red letter from the bank. Forty-two hundred dollars, past due by the thirtieth.</div>
+<div class="hd">heard: and a red letter from the bank, $4,200, passed due by the 30th.</div><div class="ch">past -&gt; passed</div><div class="ch">thirtieth -&gt; thirty</div></td>
+<td><audio controls preload="none" src="lines/2_4.wav"></audio><div class="du">4.36 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="2_5"><td class="id">2_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[sighs]</span> My father&#x27;s house had all three. I swore mine never would.</div>
+<div class="hd">heard: My father&#x27;s house had all three. I swore mine never would.</div></td>
+<td><audio controls preload="none" src="lines/2_5.wav"></audio><div class="du">4.04 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="2_6"><td class="id">2_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[bitterly]</span> I used to hide under my bed when Dad came home.</div>
+<div class="hd">heard: I used to hide under my bed when dad came home</div></td>
+<td><audio controls preload="none" src="lines/2_6.wav"></audio><div class="du">2.10 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="2_7"><td class="id">2_7</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[ashamed]</span> Now a little girl is hiding from me.</div>
+<div class="hd">heard: now a little girl is hiding from me</div></td>
+<td><audio controls preload="none" src="lines/2_7.wav"></audio><div class="du">2.11 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 3 rosie_room, night: Jen&#x27;s plan; Rosie&#x27;s broken toy; Ben leaves his keys</td></tr><tr class="ln" data-id="3_1"><td class="id">3_1</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[exhausted]</span> Twelve hours on my feet. And I came home to that.</div>
+<div class="hd">heard: 12 hours on my feet, and I came home to that.</div></td>
+<td><audio controls preload="none" src="lines/3_1.wav"></audio><div class="du">3.39 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_2"><td class="id">3_2</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[weary]</span> Every single day in the ER. Extra shifts to pay for his drinking.</div>
+<div class="hd">heard: Every single day in the ER, extra shifts to pay for his drinking.</div></td>
+<td><audio controls preload="none" src="lines/3_2.wav"></audio><div class="du">4.02 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_3"><td class="id">3_3</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[sleepy]</span> Mommy, my truck broke. The wheel fell off.</div>
+<div class="hd">heard: Mommy, my truck broke. the wheel fell off.</div></td>
+<td><audio controls preload="none" src="lines/3_3.wav"></audio><div class="du">3.39 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_4"><td class="id">3_4</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[hopeful]</span> Can Daddy fix it?</div>
+<div class="hd">heard: Can daddy fix it?</div></td>
+<td><audio controls preload="none" src="lines/3_4.wav"></audio><div class="du">1.06 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_5"><td class="id">3_5</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[sadly]</span> Daddy doesn&#x27;t fix things, baby. Daddy breaks them.</div>
+<div class="hd">heard: Daddy doesn&#x27;t fix things, baby. Daddy breaks them.</div></td>
+<td><audio controls preload="none" src="lines/3_5.wav"></audio><div class="du">3.10 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_6"><td class="id">3_6</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[guilty]</span> I shouldn&#x27;t have said that. <span class="tag">[softly]</span> But she has to stop hoping.</div>
+<div class="hd">heard: I shouldn&#x27;t have said that, but she has to stop hoping.</div></td>
+<td><audio controls preload="none" src="lines/3_6.wav"></audio><div class="du">3.04 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_7"><td class="id">3_7</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[nervous]</span> The suitcase is still behind her winter coats. He hasn&#x27;t found it.</div>
+<div class="hd">heard: The suitcase is still behind her winter coats. He hasn&#x27;t found it.</div></td>
+<td><audio controls preload="none" src="lines/3_7.wav"></audio><div class="du">3.23 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_8"><td class="id">3_8</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[determined]</span> Nine more days. On the thirtieth my paycheck clears, and we&#x27;re gone.</div>
+<div class="hd">heard: Nine more days. On the 30th my paycheck clears and we&#x27;re gone.</div><div class="ch">thirtieth -&gt; thirty</div></td>
+<td><audio controls preload="none" src="lines/3_8.wav"></audio><div class="du">3.66 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_9"><td class="id">3_9</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[anxious]</span> If he finds out before then… <span class="tag">[trembling voice]</span> I can&#x27;t think about that.</div>
+<div class="hd">heard: If he finds out before then, I can&#x27;t think about that.</div></td>
+<td><audio controls preload="none" src="lines/3_9.wav"></audio><div class="du">3.04 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_10"><td class="id">3_10</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[tearful]</span> Dana says the room is ready. <span class="tag">[whispers]</span> Just nine more days.</div>
+<div class="hd">heard: Dana says the room is ready. Just nine more days.</div></td>
+<td><audio controls preload="none" src="lines/3_10.wav"></audio><div class="du">3.15 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_11"><td class="id">3_11</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[softly]</span> Jen? I won&#x27;t come in. I&#x27;m leaving something by the door.</div>
+<div class="hd">heard: Jen. I won&#x27;t come in. I&#x27;m leaving something by the door.</div></td>
+<td><audio controls preload="none" src="lines/3_11.wav"></audio><div class="du">3.20 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_12"><td class="id">3_12</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[scared]</span> He never asks. He just comes in.</div>
+<div class="hd">heard: He never asks. He just comes in.</div></td>
+<td><audio controls preload="none" src="lines/3_12.wav"></audio><div class="du">2.15 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_13"><td class="id">3_13</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[quietly]</span> My keys. My wallet. Keep them. All of them.</div>
+<div class="hd">heard: My keys. My wallet. Keep them. All of them.</div></td>
+<td><audio controls preload="none" src="lines/3_13.wav"></audio><div class="du">3.25 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_14"><td class="id">3_14</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[suspicious]</span> His keys? He&#x27;d never give those up. Not drunk, not sober.</div>
+<div class="hd">heard: His keys? He&#x27;d never give those up. Not drunk, not sober.</div></td>
+<td><audio controls preload="none" src="lines/3_14.wav"></audio><div class="du">3.91 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_15"><td class="id">3_15</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[bitterly]</span> He wants something. He always does after a night like this.</div>
+<div class="hd">heard: He wants something. He always does after a night like this.</div></td>
+<td><audio controls preload="none" src="lines/3_15.wav"></audio><div class="du">3.20 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_16"><td class="id">3_16</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[sleepy]</span> Night, Daddy.</div>
+<div class="hd">heard: Night, daddy.</div></td>
+<td><audio controls preload="none" src="lines/3_16.wav"></audio><div class="du">0.95 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="3_17"><td class="id">3_17</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[voice breaking]</span> Night, sweetheart.</div>
+<div class="hd">heard: Night, sweetheart.</div></td>
+<td><audio controls preload="none" src="lines/3_17.wav"></audio><div class="du">0.97 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 4 bathroom, night: Ben accepts the body and says his plan</td></tr><tr class="ln" data-id="4_1"><td class="id">4_1</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[shaky breath]</span> My hands won&#x27;t stop shaking.</div>
+<div class="hd">heard: My hands won&#x27;t stop shaking.</div></td>
+<td><audio controls preload="none" src="lines/4_1.wav"></audio><div class="du">1.93 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="4_2"><td class="id">4_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[worried]</span> That&#x27;s the body asking for a drink. It gets worse before it gets better.</div>
+<div class="hd">heard: That&#x27;s the body asking for a drink. It gets worse before it gets better.</div></td>
+<td><audio controls preload="none" src="lines/4_2.wav"></audio><div class="du">3.35 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="4_3"><td class="id">4_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[grim]</span> Dad tried to quit cold once. He ended up in the ER, shaking on the floor.</div>
+<div class="hd">heard: Dad tried to quit cold once. He ended up in the ER, shaking on the floor.</div></td>
+<td><audio controls preload="none" src="lines/4_3.wav"></audio><div class="du">3.80 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="4_4"><td class="id">4_4</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[frightened]</span> Seizures can start in a day or two. I&#x27;m not doing this alone.</div>
+<div class="hd">heard: Seizures can start in a day or two. I&#x27;m not doing this alone.</div></td>
+<td><audio controls preload="none" src="lines/4_4.wav"></audio><div class="du">2.99 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="4_5"><td class="id">4_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[determined]</span> Okay, Frank. Wherever you are… I&#x27;m taking it from here.</div>
+<div class="hd">heard: Okay Frank, wherever you are, I&#x27;m taking it from here.</div></td>
+<td><audio controls preload="none" src="lines/4_5.wav"></audio><div class="du">3.16 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="4_6"><td class="id">4_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[resolute]</span> First, I get this body sober. The safe way. Then I fix what he broke.</div>
+<div class="hd">heard: First, I get this body sober. The safe way. Then I fix what he broke.</div></td>
+<td><audio controls preload="none" src="lines/4_6.wav"></audio><div class="du">4.66 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="4_7"><td class="id">4_7</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[softly]</span> One bolt at a time.</div>
+<div class="hd">heard: One bolt at a time.</div></td>
+<td><audio controls preload="none" src="lines/4_7.wav"></audio><div class="du">1.17 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 5 kitchen, morning: day one; the bottles go down the sink</td></tr><tr class="ln" data-id="5_1"><td class="id">5_1</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[tense]</span> Six thirty. Coffee. Don&#x27;t wake him.</div>
+<div class="hd">heard: 6.30. Coffee. Don&#x27;t wake him.</div><div class="ch">six thirty -&gt; 630</div></td>
+<td><audio controls preload="none" src="lines/5_1.wav"></audio><div class="du">2.58 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_2"><td class="id">5_2</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[surprised]</span> Why is he up? <span class="tag">[alarmed]</span> Why is the sink full of bottles?</div>
+<div class="hd">heard: Why is he up? Why is the sink full of bottles?</div></td>
+<td><audio controls preload="none" src="lines/5_2.wav"></audio><div class="du">2.89 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_3"><td class="id">5_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[calm]</span> Morning. Every bottle I could find. Behind the cereal, under the couch, in the garage.</div>
+<div class="hd">heard: Morning. Every bottle I could find behind the cereal under the couch in the garage</div></td>
+<td><audio controls preload="none" src="lines/5_3.wav"></audio><div class="du">4.55 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_4"><td class="id">5_4</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[skeptical]</span> He&#x27;s done this before. <span class="tag">[bitterly]</span> It lasted two days.</div>
+<div class="hd">heard: He&#x27;s done this before. It lasted two days.</div></td>
+<td><audio controls preload="none" src="lines/5_4.wav"></audio><div class="du">2.86 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_5"><td class="id">5_5</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[bitter]</span> Then came the flowers. Then came the shouting. Then came the wall.</div>
+<div class="hd">heard: Then came the flowers. Then came the shouting. Then came the wall.</div></td>
+<td><audio controls preload="none" src="lines/5_5.wav"></audio><div class="du">3.75 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_6"><td class="id">5_6</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[excited]</span> Daddy, can I draw on the calendar?</div>
+<div class="hd">heard: Daddy, can I draw on the calendar?</div></td>
+<td><audio controls preload="none" src="lines/5_6.wav"></audio><div class="du">1.84 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_7"><td class="id">5_7</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[warmly]</span> Sure. Write &quot;Day one.&quot; Big letters.</div>
+<div class="hd">heard: Sure, write day one, big letters.</div></td>
+<td><audio controls preload="none" src="lines/5_7.wav"></audio><div class="du">2.65 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_8"><td class="id">5_8</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[proud]</span> Day one! And a star!</div>
+<div class="hd">heard: Day one! And a star!</div></td>
+<td><audio controls preload="none" src="lines/5_8.wav"></audio><div class="du">1.86 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_9"><td class="id">5_9</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[touched]</span> A star. For one morning without a drink.</div>
+<div class="hd">heard: A star for one morning without a drink,</div></td>
+<td><audio controls preload="none" src="lines/5_9.wav"></audio><div class="du">2.36 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="5_10"><td class="id">5_10</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[uneasy]</span> A star. She still thinks he&#x27;s sick and getting better.</div>
+<div class="hd">heard: A star. She still thinks he&#x27;s sick and getting better.</div></td>
+<td><audio controls preload="none" src="lines/5_10.wav"></audio><div class="du">2.94 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 6 kitchen, morning: the clinic call; no school, so Jen has to leave Rosie with him</td></tr><tr class="ln" data-id="6_1"><td class="id">6_1</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[politely]</span> Hi. I need to stop drinking, and I need help doing it safely.</div>
+<div class="hd">heard: Hi, I need to stop drinking. and I need help doing it safely.</div></td>
+<td><audio controls preload="none" src="lines/6_1.wav"></audio><div class="du">3.31 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_2"><td class="id">6_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[relieved]</span> Supervised detox. Yes. Nine o&#x27;clock is perfect. Thank you.</div>
+<div class="hd">heard: Supervised detox. Yes! 9 o is perfect. Thank you.</div><div class="ch">oclock -&gt; o clock</div></td>
+<td><audio controls preload="none" src="lines/6_2.wav"></audio><div class="du">3.89 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_3"><td class="id">6_3</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[stunned]</span> Supervised detox? <span class="tag">[disbelieving]</span> Since when does Frank know those words?</div>
+<div class="hd">heard: Supervised detox? Since when does Frank know those words?</div></td>
+<td><audio controls preload="none" src="lines/6_3.wav"></audio><div class="du">3.63 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_4"><td class="id">6_4</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[stressed]</span> Rosie&#x27;s school is closed today. I can&#x27;t miss another shift. They&#x27;ll fire me.</div>
+<div class="hd">heard: Rosie&#x27;s school is closed today. I can&#x27;t miss another shift. they&#x27;ll fire me.</div></td>
+<td><audio controls preload="none" src="lines/6_4.wav"></audio><div class="du">4.29 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_5"><td class="id">6_5</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[anguished]</span> And I have nobody else to call. Nobody.</div>
+<div class="hd">heard: And I have nobody else to call. Nobody.</div></td>
+<td><audio controls preload="none" src="lines/6_5.wav"></audio><div class="du">2.60 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_6"><td class="id">6_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[gently]</span> She can come to the clinic with me. Then we stay home. I won&#x27;t touch a drop.</div>
+<div class="hd">heard: She can come to the clinic with me. Then we stay home. I won&#x27;t touch a drop.</div></td>
+<td><audio controls preload="none" src="lines/6_6.wav"></audio><div class="du">3.65 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_7"><td class="id">6_7</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[firmly]</span> Gloria will check on her at noon.</div>
+<div class="hd">heard: Gloria will check on her at noon.</div></td>
+<td><audio controls preload="none" src="lines/6_7.wav"></audio><div class="du">1.87 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_8"><td class="id">6_8</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[cold]</span> If she has one scratch, I&#x27;m calling the police.</div>
+<div class="hd">heard: If she has one scratch, I&#x27;m calling the police.</div></td>
+<td><audio controls preload="none" src="lines/6_8.wav"></audio><div class="du">2.51 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_9"><td class="id">6_9</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[sincerely]</span> You should. You&#x27;d be right to.</div>
+<div class="hd">heard: You should. You&#x27;d be right to.</div></td>
+<td><audio controls preload="none" src="lines/6_9.wav"></audio><div class="du">1.61 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_10"><td class="id">6_10</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[worried]</span> Eleven dollars and forty cents in his bank account.</div>
+<div class="hd">heard: $11.40 in his bank account.</div></td>
+<td><audio controls preload="none" src="lines/6_10.wav"></audio><div class="du">2.35 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln flagged" data-id="6_11"><td class="id">6_11</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[overwhelmed]</span> And forty-two hundred due on the garage. <span class="tag">[sighs]</span> One problem at a time.</div>
+<div class="hd">heard: and $4,200 due on the garage, one problem at a time.</div></td>
+<td><audio controls preload="none" src="lines/6_11.wav"></audio><div class="du">3.92 s · ben_thoughts_1</div></td><td><div class="fl">extra: dollars</div></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="6_12"><td class="id">6_12</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[pained]</span> My skin&#x27;s crawling. My hands can barely hold the cup.</div>
+<div class="hd">heard: My skin&#x27;s crawling. My hands can barely hold the cup.</div></td>
+<td><audio controls preload="none" src="lines/6_12.wav"></audio><div class="du">2.87 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 7 garage, day: the tow truck under the tarp; Rosie helps</td></tr><tr class="ln" data-id="7_1"><td class="id">7_1</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[curious]</span> Daddy, what&#x27;s under the big blanket?</div>
+<div class="hd">heard: Daddy, what&#x27;s under the big blanket?</div></td>
+<td><audio controls preload="none" src="lines/7_1.wav"></audio><div class="du">2.06 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_2"><td class="id">7_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[amused]</span> Let&#x27;s find out. On three. One, two… three!</div>
+<div class="hd">heard: Let&#x27;s find out on 3! One, two, three!</div></td>
+<td><audio controls preload="none" src="lines/7_2.wav"></audio><div class="du">3.58 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_3"><td class="id">7_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[amazed]</span> A tow truck. Old, but solid. And a whole wall of good tools.</div>
+<div class="hd">heard: A tow truck? Old, but solid, and a whole wall of good tools.</div></td>
+<td><audio controls preload="none" src="lines/7_3.wav"></audio><div class="du">3.98 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_4"><td class="id">7_4</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[moved]</span> &quot;Hale Auto.&quot; His father&#x27;s garage, buried under dust.</div>
+<div class="hd">heard: Hail Auto. His father&#x27;s garage, buried under dust.</div><div class="ch">hale -&gt; hail</div></td>
+<td><audio controls preload="none" src="lines/7_4.wav"></audio><div class="du">3.28 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_5"><td class="id">7_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[wistful]</span> My dad had a garage too. He drank it into the ground.</div>
+<div class="hd">heard: My dad had a garage too. He drank it into the ground.</div></td>
+<td><audio controls preload="none" src="lines/7_5.wav"></audio><div class="du">2.77 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_6"><td class="id">7_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[determined]</span> Not this one. Not this time.</div>
+<div class="hd">heard: Not this one. Not this time.</div></td>
+<td><audio controls preload="none" src="lines/7_6.wav"></audio><div class="du">1.66 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_7"><td class="id">7_7</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[sadly]</span> That&#x27;s Grandpa&#x27;s truck. It doesn&#x27;t go anymore.</div>
+<div class="hd">heard: That&#x27;s grandpa&#x27;s truck. It doesn&#x27;t go anymore.</div></td>
+<td><audio controls preload="none" src="lines/7_7.wav"></audio><div class="du">2.87 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_8"><td class="id">7_8</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[gently]</span> A dead battery, maybe. A dirty fuel line. Nothing we can&#x27;t fix.</div>
+<div class="hd">heard: A dead battery, maybe. A dirty fuel line. Nothing we can&#x27;t fix.</div></td>
+<td><audio controls preload="none" src="lines/7_8.wav"></audio><div class="du">3.35 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_9"><td class="id">7_9</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[excited]</span> Can I help? I know where the purple wrench is!</div>
+<div class="hd">heard: Can I help? I know where the purple wrench is!</div></td>
+<td><audio controls preload="none" src="lines/7_9.wav"></audio><div class="du">2.29 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_10"><td class="id">7_10</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[warmly]</span> The purple wrench. My favorite. You&#x27;re hired.</div>
+<div class="hd">heard: The Purple Wrench. My favorite. You&#x27;re hired.</div></td>
+<td><audio controls preload="none" src="lines/7_10.wav"></audio><div class="du">2.71 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="7_11"><td class="id">7_11</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[hopeful]</span> She&#x27;s not scared in here. Good. Let&#x27;s keep it that way.</div>
+<div class="hd">heard: She&#x27;s not scared in here. Good. Let&#x27;s keep it that way.</div></td>
+<td><audio controls preload="none" src="lines/7_11.wav"></audio><div class="du">2.76 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 8 driveway, day: Gloria comes to check on Rosie; her car dies</td></tr><tr class="ln" data-id="8_1"><td class="id">8_1</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[sharp]</span> Frank Hale. Jen asked me to check on that baby. Where is she?</div>
+<div class="hd">heard: Frank Hale! Jen asked me to check on that baby. Where is she?</div></td>
+<td><audio controls preload="none" src="lines/8_1.wav"></audio><div class="du">3.23 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="8_2"><td class="id">8_2</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[cheerful]</span> Hi, Miss Gloria! I&#x27;m working!</div>
+<div class="hd">heard: hi miss gloria i&#x27;m working</div></td>
+<td><audio controls preload="none" src="lines/8_2.wav"></audio><div class="du">1.59 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="8_3"><td class="id">8_3</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[suspicious]</span> Working. Uh-huh. <span class="tag">[annoyed]</span> And my car picks right now to die in your driveway.</div>
+<div class="hd">heard: Working. Uh -huh. And my car picks right now to die in your driveway.</div></td>
+<td><audio controls preload="none" src="lines/8_3.wav"></audio><div class="du">4.54 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="8_4"><td class="id">8_4</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[dry]</span> Don&#x27;t you touch it. You&#x27;ll only make it worse.</div>
+<div class="hd">heard: Don&#x27;t you touch it. You&#x27;ll only make it worse.</div></td>
+<td><audio controls preload="none" src="lines/8_4.wav"></audio><div class="du">2.28 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="8_5"><td class="id">8_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[casually]</span> It clicks but won&#x27;t turn over? That&#x27;s your battery terminal. Ten minutes.</div>
+<div class="hd">heard: It clicks, but won&#x27;t turn over? That&#x27;s your battery terminal. Ten minutes.</div></td>
+<td><audio controls preload="none" src="lines/8_5.wav"></audio><div class="du">3.43 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="8_6"><td class="id">8_6</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[scoffing]</span> Frank Hale fixing something? I&#x27;ll believe it when it runs.</div>
+<div class="hd">heard: Frank Hale fixing something? I&#x27;ll believe it when it runs.</div></td>
+<td><audio controls preload="none" src="lines/8_6.wav"></audio><div class="du">3.60 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 9 driveway, day: the fix; the plant</td></tr><tr class="ln" data-id="9_1"><td class="id">9_1</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[focused]</span> Rosie, purple wrench, please.</div>
+<div class="hd">heard: Rosie, purple wrench, please.</div></td>
+<td><audio controls preload="none" src="lines/9_1.wav"></audio><div class="du">1.38 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_2"><td class="id">9_2</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[proud]</span> Purple wrench, coming!</div>
+<div class="hd">heard: purple wrench coming</div></td>
+<td><audio controls preload="none" src="lines/9_2.wav"></audio><div class="du">1.44 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_3"><td class="id">9_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[concentrating]</span> Corroded terminal. Clean it, tighten it… <span class="tag">[satisfied]</span> and there.</div>
+<div class="hd">heard: Corroded terminal. Clean it. Tighten it. And there</div></td>
+<td><audio controls preload="none" src="lines/9_3.wav"></audio><div class="du">3.26 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_4"><td class="id">9_4</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[shocked]</span> Well, I&#x27;ll be.</div>
+<div class="hd">heard: Well, I&#x27;ll be.</div></td>
+<td><audio controls preload="none" src="lines/9_4.wav"></audio><div class="du">1.39 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_5"><td class="id">9_5</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[suspicious]</span> Where&#x27;d he learn that? He couldn&#x27;t fix a sandwich last month.</div>
+<div class="hd">heard: Where&#x27;d he learn that? He couldn&#x27;t fix a sandwich last month.</div></td>
+<td><audio controls preload="none" src="lines/9_5.wav"></audio><div class="du">3.00 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_6"><td class="id">9_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[hopeful]</span> No charge. Just… tell people Hale&#x27;s is open.</div>
+<div class="hd">heard: No charge. Just tell people Hales is open.</div></td>
+<td><audio controls preload="none" src="lines/9_6.wav"></audio><div class="du">2.35 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_7"><td class="id">9_7</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[grudging]</span> Hm. We&#x27;ll see.</div>
+<div class="hd">heard: Hmph. We&#x27;ll see.</div><div class="ch">hm -&gt; hmph</div></td>
+<td><audio controls preload="none" src="lines/9_7.wav"></audio><div class="du">1.20 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_8"><td class="id">9_8</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[softening]</span> And this baby looks fine. I&#x27;ll be telling Jen so.</div>
+<div class="hd">heard: And this baby looks fine. I&#x27;ll be telling Jen so.</div></td>
+<td><audio controls preload="none" src="lines/9_8.wav"></audio><div class="du">2.71 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_9"><td class="id">9_9</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[delighted]</span> We fixed it! Daddy, we fixed it!</div>
+<div class="hd">heard: we fixed it daddy we fixed it</div></td>
+<td><audio controls preload="none" src="lines/9_9.wav"></audio><div class="du">2.93 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="9_10"><td class="id">9_10</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[moved]</span> We. <span class="tag">[softly]</span> She said we.</div>
+<div class="hd">heard: we she said we</div></td>
+<td><audio controls preload="none" src="lines/9_10.wav"></audio><div class="du">1.91 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 10 kitchen, night: Jen comes home to a fed, happy Rosie</td></tr><tr class="ln" data-id="10_1"><td class="id">10_1</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[exhausted]</span> Twelve hours. My feet are on fire. <span class="tag">[nervous]</span> Please let her be okay.</div>
+<div class="hd">heard: Twelve hours. My feet are on fire. Please let her be okay.</div></td>
+<td><audio controls preload="none" src="lines/10_1.wav"></audio><div class="du">4.60 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="10_2"><td class="id">10_2</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[excited]</span> Mommy! I fixed Miss Gloria&#x27;s car! With the purple wrench!</div>
+<div class="hd">heard: Mommy! I fixed Miss Gloria&#x27;s car with the purple wrench!</div></td>
+<td><audio controls preload="none" src="lines/10_2.wav"></audio><div class="du">3.51 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="10_3"><td class="id">10_3</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[confused]</span> Dinner on the table. The dishes washed. <span class="tag">[suspicious]</span> What is he planning?</div>
+<div class="hd">heard: Dinner on the table. The dish washed. What is he planning?</div><div class="ch">dishes -&gt; dish is</div></td>
+<td><audio controls preload="none" src="lines/10_3.wav"></audio><div class="du">3.39 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="10_4"><td class="id">10_4</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[gently]</span> There&#x27;s spaghetti. I ate already. I&#x27;ll stay out of your way.</div>
+<div class="hd">heard: There&#x27;s spaghetti. I ate already. I&#x27;ll stay out of your way.</div></td>
+<td><audio controls preload="none" src="lines/10_4.wav"></audio><div class="du">2.74 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="10_5"><td class="id">10_5</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[wary]</span> His hands are shaking. He&#x27;s sweating. That&#x27;s withdrawal.</div>
+<div class="hd">heard: His hands are shaking. He&#x27;s sweating. That&#x27;s withdrawal.</div></td>
+<td><audio controls preload="none" src="lines/10_5.wav"></audio><div class="du">3.14 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="10_6"><td class="id">10_6</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[conflicted]</span> He&#x27;s really doing it. <span class="tag">[bitterly]</span> Or he&#x27;s really good at pretending.</div>
+<div class="hd">heard: He&#x27;s really doing it. Or he&#x27;s really good at pretending.</div></td>
+<td><audio controls preload="none" src="lines/10_6.wav"></audio><div class="du">3.09 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="10_7"><td class="id">10_7</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[happy]</span> Daddy made the noodles curly, Mommy!</div>
+<div class="hd">heard: Daddy made the noodles curly, Mommy!</div></td>
+<td><audio controls preload="none" src="lines/10_7.wav"></audio><div class="du">1.84 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="10_8"><td class="id">10_8</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[tearful]</span> She&#x27;s laughing. When did she last laugh at this table?</div>
+<div class="hd">heard: She&#x27;s laughing when did she last laugh at this table?</div></td>
+<td><audio controls preload="none" src="lines/10_8.wav"></audio><div class="du">3.17 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 11 kitchen, night: Ray at the back door with a six-pack</td></tr><tr class="ln" data-id="11_1"><td class="id">11_1</td>
+<td><b style="color:#8a9a4b">RAY</b> <span class="k">says</span><div class="tx"><span class="tag">[cheerful]</span> Frankie! There he is. Brought you a little something. Your favorite.</div>
+<div class="hd">heard: Frankie! There he is! Brought you a little something. Your favorite.</div></td>
+<td><audio controls preload="none" src="lines/11_1.wav"></audio><div class="du">3.98 s · ray_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_2"><td class="id">11_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[strained]</span> Oh no. The smell. My whole body wants it.</div>
+<div class="hd">heard: oh no The smell. My whole body wants it.</div></td>
+<td><audio controls preload="none" src="lines/11_2.wav"></audio><div class="du">3.49 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_3"><td class="id">11_3</td>
+<td><b style="color:#8a9a4b">RAY</b> <span class="k">says</span><div class="tx"><span class="tag">[teasing]</span> You look like death, buddy. One cold one&#x27;ll fix that right up.</div>
+<div class="hd">heard: You look like death, buddy. One cold one fix that right up.</div><div class="ch">onell -&gt; one will</div></td>
+<td><audio controls preload="none" src="lines/11_3.wav"></audio><div class="du">3.56 s · ray_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_4"><td class="id">11_4</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[tempted]</span> Just one. To stop the shaking. <span class="tag">[angry]</span> No. That&#x27;s him talking. Not me.</div>
+<div class="hd">heard: Just one. To stop the shaking. No, that&#x27;s him talking, not me.</div></td>
+<td><audio controls preload="none" src="lines/11_4.wav"></audio><div class="du">3.94 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_5"><td class="id">11_5</td>
+<td><b style="color:#8a9a4b">RAY</b> <span class="k">says</span><div class="tx"><span class="tag">[pushy]</span> And hey, Lucky&#x27;s wants their three hundred eighty bucks. Come down tonight, we&#x27;ll sort it out.</div>
+<div class="hd">heard: And hey, Lucky&#x27;s wants their 380 bucks. Come down tonight. We&#x27;ll sort it out.</div></td>
+<td><audio controls preload="none" src="lines/11_5.wav"></audio><div class="du">4.38 s · ray_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_6"><td class="id">11_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[firmly]</span> I&#x27;m done, Ray. I&#x27;ll pay the tab. But I&#x27;m done.</div>
+<div class="hd">heard: I&#x27;m done, Ray. I&#x27;ll pay the tab, but I&#x27;m done.</div></td>
+<td><audio controls preload="none" src="lines/11_6.wav"></audio><div class="du">2.70 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_7"><td class="id">11_7</td>
+<td><b style="color:#8a9a4b">RAY</b> <span class="k">says</span><div class="tx"><span class="tag">[laughs]</span> Done? You? <span class="tag">[mocking]</span> I&#x27;ll give it a week.</div>
+<div class="hd">heard: Done? You? I&#x27;ll give it a week.</div></td>
+<td><audio controls preload="none" src="lines/11_7.wav"></audio><div class="du">3.42 s · ray_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_8"><td class="id">11_8</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[quietly]</span> Goodnight, Ray.</div>
+<div class="hd">heard: Good Ray.</div><div class="ch">goodnight -&gt; good night</div></td>
+<td><audio controls preload="none" src="lines/11_8.wav"></audio><div class="du">0.63 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_9"><td class="id">11_9</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[shaky breath]</span> My hands are shaking worse. <span class="tag">[relieved]</span> But the door&#x27;s closed.</div>
+<div class="hd">heard: My hands are shaking worse. But the door&#x27;s closed.</div></td>
+<td><audio controls preload="none" src="lines/11_9.wav"></audio><div class="du">2.82 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_10"><td class="id">11_10</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[stunned]</span> He said no. <span class="tag">[whispers]</span> I&#x27;ve never heard him say no to Ray.</div>
+<div class="hd">heard: He said no I&#x27;ve never heard him say no to Ray.</div></td>
+<td><audio controls preload="none" src="lines/11_10.wav"></audio><div class="du">3.04 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="11_11"><td class="id">11_11</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[guarded]</span> It&#x27;s one night. One night means nothing.</div>
+<div class="hd">heard: It&#x27;s one night. One night means nothing.</div></td>
+<td><audio controls preload="none" src="lines/11_11.wav"></audio><div class="du">2.15 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 12 hallway, night: Ben patches the hole in the wall</td></tr><tr class="ln" data-id="12_1"><td class="id">12_1</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[startled]</span> Midnight. What is that noise?</div>
+<div class="hd">heard: Midnight? What is that noise?</div></td>
+<td><audio controls preload="none" src="lines/12_1.wav"></audio><div class="du">1.82 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_2"><td class="id">12_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[ashamed]</span> I can&#x27;t take back what he did. <span class="tag">[determined]</span> But I can stop her from looking at it.</div>
+<div class="hd">heard: I can&#x27;t take back what he did, but I can stop her from looking at it.</div></td>
+<td><audio controls preload="none" src="lines/12_2.wav"></audio><div class="du">3.22 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_3"><td class="id">12_3</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[shaken]</span> He&#x27;s patching the wall. <span class="tag">[voice breaking]</span> That wall.</div>
+<div class="hd">heard: He&#x27;s patching the wall. That wall!</div></td>
+<td><audio controls preload="none" src="lines/12_3.wav"></audio><div class="du">2.35 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_4"><td class="id">12_4</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[bitterly]</span> One patch doesn&#x27;t fix two years.</div>
+<div class="hd">heard: One patch doesn&#x27;t fix two years.</div></td>
+<td><audio controls preload="none" src="lines/12_4.wav"></audio><div class="du">2.03 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_5"><td class="id">12_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[softly]</span> Sorry. Did I wake you? I&#x27;ll be quiet.</div>
+<div class="hd">heard: Sorry, did I wake you? I&#x27;ll be quiet,</div></td>
+<td><audio controls preload="none" src="lines/12_5.wav"></audio><div class="du">2.24 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_6"><td class="id">12_6</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[quietly]</span> Why are you doing this?</div>
+<div class="hd">heard: Why are you doing this?</div></td>
+<td><audio controls preload="none" src="lines/12_6.wav"></audio><div class="du">1.26 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_7"><td class="id">12_7</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[ashamed]</span> Because it should never have been there. <span class="tag">[gently]</span> You don&#x27;t owe me anything, Jen.</div>
+<div class="hd">heard: because it should never have been there. You don&#x27;t owe me anything, Jen.</div></td>
+<td><audio controls preload="none" src="lines/12_7.wav"></audio><div class="du">3.40 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_8"><td class="id">12_8</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[confused]</span> He&#x27;s never said sorry without wanting something back.</div>
+<div class="hd">heard: He&#x27;s never said sorry without wanting something back.</div></td>
+<td><audio controls preload="none" src="lines/12_8.wav"></audio><div class="du">2.42 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_9"><td class="id">12_9</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[uneasy]</span> Frank says sorry with flowers. This man says it with a putty knife.</div>
+<div class="hd">heard: Frank says sorry with flowers. This man says it with a putty knife.</div></td>
+<td><audio controls preload="none" src="lines/12_9.wav"></audio><div class="du">3.67 s · jen_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="12_10"><td class="id">12_10</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[exhausted]</span> The cravings come in waves. I just have to ride them out.</div>
+<div class="hd">heard: The cravings come in waves. I just have to ride them out.</div></td>
+<td><audio controls preload="none" src="lines/12_10.wav"></audio><div class="du">2.85 s · ben_thoughts_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 13 kitchen, morning: day two; the Child Services letter</td></tr><tr class="ln" data-id="13_1"><td class="id">13_1</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[tired]</span> Day two. <span class="tag">[alarmed]</span> And a letter from Child Services.</div>
+<div class="hd">heard: Day two. And a letter from Child Services.</div></td>
+<td><audio controls preload="none" src="lines/13_1.wav"></audio><div class="du">3.14 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="13_2"><td class="id">13_2</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[panicked]</span> Rosie&#x27;s school counselor saw one of her drawings. They&#x27;re coming to the house.</div>
+<div class="hd">heard: Rose&#x27;s school counselor saw one of her drawings. They&#x27;re coming to the house</div><div class="ch">rosies -&gt; roses</div></td>
+<td><audio controls preload="none" src="lines/13_2.wav"></audio><div class="du">3.40 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="13_3"><td class="id">13_3</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[frightened]</span> Fourteen days. A home visit.</div>
+<div class="hd">heard: 14 days, a home visit.</div></td>
+<td><audio controls preload="none" src="lines/13_3.wav"></audio><div class="du">2.44 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="13_4"><td class="id">13_4</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[terrified]</span> If they see what this house was… they&#x27;ll take her from both of us.</div>
+<div class="hd">heard: If they see what this house was... They&#x27;ll take her from both of us</div></td>
+<td><audio controls preload="none" src="lines/13_4.wav"></audio><div class="du">3.86 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="13_5"><td class="id">13_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[steady]</span> Then in fourteen days, they&#x27;ll see a different house.</div>
+<div class="hd">heard: Then in 14 days, they&#x27;ll see a different house.</div></td>
+<td><audio controls preload="none" src="lines/13_5.wav"></audio><div class="du">2.35 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="13_6"><td class="id">13_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[determined]</span> Fourteen days. The clock just got louder.</div>
+<div class="hd">heard: 14 days! The clock just got louder!</div></td>
+<td><audio controls preload="none" src="lines/13_6.wav"></audio><div class="du">2.77 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="13_7"><td class="id">13_7</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[desperate]</span> Nine days to the thirtieth. Fourteen to the visit. <span class="tag">[whispers]</span> I have to get her out first.</div>
+<div class="hd">heard: 9 days to the 30th. 14 to the visit. I have to get her out first.</div><div class="ch">thirtieth -&gt; thirty</div></td>
+<td><audio controls preload="none" src="lines/13_7.wav"></audio><div class="du">5.08 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 14 garage, day: Gloria is back, stunned, and pays</td></tr><tr class="ln" data-id="14_1"><td class="id">14_1</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[amazed]</span> Frank. My car ran all the way to Ridgeville and back. Not one cough.</div>
+<div class="hd">heard: Frank, my car ran all the way to Ridgeville and back, not one cough.</div></td>
+<td><audio controls preload="none" src="lines/14_1.wav"></audio><div class="du">4.41 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="14_2"><td class="id">14_2</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[grudging]</span> Sixty dollars. I sent it to your phone. Don&#x27;t you argue with me.</div>
+<div class="hd">heard: $60. I sent it to your phone. Don&#x27;t you argue with me.</div></td>
+<td><audio controls preload="none" src="lines/14_2.wav"></audio><div class="du">3.62 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="14_3"><td class="id">14_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[surprised]</span> Seventy-one dollars and forty cents. <span class="tag">[chuckles]</span> I&#x27;m rich.</div>
+<div class="hd">heard: $71.40! I&#x27;m rich</div></td>
+<td><audio controls preload="none" src="lines/14_3.wav"></audio><div class="du">3.18 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="14_4"><td class="id">14_4</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[curious]</span> And my nephew&#x27;s truck makes a noise like a dying goose. Can you look at it?</div>
+<div class="hd">heard: And my nephew&#x27;s truck makes a noise like a dying goose. Can you look at it?</div></td>
+<td><audio controls preload="none" src="lines/14_4.wav"></audio><div class="du">3.56 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="14_5"><td class="id">14_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[happy]</span> Bring it tomorrow.</div>
+<div class="hd">heard: Bring it tomorrow!</div></td>
+<td><audio controls preload="none" src="lines/14_5.wav"></audio><div class="du">0.84 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="14_6"><td class="id">14_6</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[suspicious]</span> Who are you? Because you sure aren&#x27;t the Frank I know.</div>
+<div class="hd">heard: Who are you? Because you sure aren&#x27;t the Frank I know.</div></td>
+<td><audio controls preload="none" src="lines/14_6.wav"></audio><div class="du">2.43 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="14_7"><td class="id">14_7</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[nervous]</span> If only she knew.</div>
+<div class="hd">heard: if only she knew</div></td>
+<td><audio controls preload="none" src="lines/14_7.wav"></audio><div class="du">1.51 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="14_8"><td class="id">14_8</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[hopeful]</span> Sixty dollars won&#x27;t save the garage. <span class="tag">[determined]</span> But it&#x27;s a start.</div>
+<div class="hd">heard: $60 won&#x27;t save the garage But it&#x27;s a start!</div></td>
+<td><audio controls preload="none" src="lines/14_8.wav"></audio><div class="du">3.39 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 15 driveway, night: Jen&#x27;s car is fixed</td></tr><tr class="ln" data-id="15_1"><td class="id">15_1</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[weary]</span> Another bus home in the dark. Forty minutes standing.</div>
+<div class="hd">heard: Another bus home in the dark. 40 minutes standing.</div></td>
+<td><audio controls preload="none" src="lines/15_1.wav"></audio><div class="du">3.25 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="15_2"><td class="id">15_2</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[surprised]</span> Wait. Why is my car running?</div>
+<div class="hd">heard: Wait, why is my car running?</div></td>
+<td><audio controls preload="none" src="lines/15_2.wav"></audio><div class="du">1.79 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="15_3"><td class="id">15_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[shyly]</span> The fuel pump was dying. It&#x27;s fixed. You can drive yourself tomorrow.</div>
+<div class="hd">heard: The fuel pump was dying. It&#x27;s fixed. You can drive yourself tomorrow.</div></td>
+<td><audio controls preload="none" src="lines/15_3.wav"></audio><div class="du">3.25 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="15_4"><td class="id">15_4</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[moved]</span> He fixed my car. <span class="tag">[conflicted]</span> Frank never even noticed I took the bus.</div>
+<div class="hd">heard: He fixed my car. Frank never even noticed I took the bus.</div></td>
+<td><audio controls preload="none" src="lines/15_4.wav"></audio><div class="du">3.54 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="15_5"><td class="id">15_5</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">says</span><div class="tx"><span class="tag">[hesitant]</span> …Thanks.</div>
+<div class="hd">heard: Thanks.</div></td>
+<td><audio controls preload="none" src="lines/15_5.wav"></audio><div class="du">0.78 s · jen_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="15_6"><td class="id">15_6</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[emotional]</span> One word. It sounds like a whole song.</div>
+<div class="hd">heard: One word. It sounds like a whole song.</div></td>
+<td><audio controls preload="none" src="lines/15_6.wav"></audio><div class="du">2.51 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="15_7"><td class="id">15_7</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[confused]</span> I don&#x27;t know who this man is. <span class="tag">[quietly]</span> And I don&#x27;t know if I&#x27;m allowed to like him.</div>
+<div class="hd">heard: I don&#x27;t know who this man is. And I don&#x27;t know if I&#x27;m allowed to like him.</div></td>
+<td><audio controls preload="none" src="lines/15_7.wav"></audio><div class="du">3.81 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 16 kitchen, morning: day three; the payoff on the phone</td></tr><tr class="ln" data-id="16_1"><td class="id">16_1</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[puzzled]</span> Why does my phone keep buzzing?</div>
+<div class="hd">heard: Why does my phone keep buzzing?</div></td>
+<td><audio controls preload="none" src="lines/16_1.wav"></audio><div class="du">1.48 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="16_2"><td class="id">16_2</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[giggles]</span> Daddy, it&#x27;s making music!</div>
+<div class="hd">heard: Daddy, it&#x27;s making music!</div></td>
+<td><audio controls preload="none" src="lines/16_2.wav"></audio><div class="du">2.39 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="16_3"><td class="id">16_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[stunned]</span> Gloria posted on the neighborhood app. &quot;Hale&#x27;s is open. Fixed my car in ten minutes.&quot;</div>
+<div class="hd">heard: Gloria posted on the neighborhood app. Hales is open. Fixed my car in 10 minutes.</div></td>
+<td><audio controls preload="none" src="lines/16_3.wav"></audio><div class="du">4.80 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="16_4"><td class="id">16_4</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[amazed]</span> Forty comments. Twelve booking requests.</div>
+<div class="hd">heard: 40 comments, 12 booking requests,</div></td>
+<td><audio controls preload="none" src="lines/16_4.wav"></audio><div class="du">2.61 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln flagged" data-id="16_5"><td class="id">16_5</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[overwhelmed]</span> A hundred dollar deposit each. <span class="tag">[gasps]</span> That&#x27;s twelve hundred dollars.</div>
+<div class="hd">heard: a $100 deposit each! That&#x27;s $1,200!</div><div class="ch">dollar -&gt; dollars</div></td>
+<td><audio controls preload="none" src="lines/16_5.wav"></audio><div class="du">3.78 s · ben_thoughts_2</div></td><td><div class="fl">extra: one</div></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="16_6"><td class="id">16_6</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[shocked]</span> Twelve hundred and seventy-one dollars? In Frank&#x27;s account?</div>
+<div class="hd">heard: Twelve hundred and seventy -one dollars?! In Frank&#x27;s account?</div></td>
+<td><audio controls preload="none" src="lines/16_6.wav"></audio><div class="du">3.49 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="16_7"><td class="id">16_7</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[stunned]</span> He&#x27;s not spending it at Lucky&#x27;s. He&#x27;s showing it to Rosie.</div>
+<div class="hd">heard: He&#x27;s not spending it at Lucky&#x27;s. He&#x27;s showing it to Rosie.</div></td>
+<td><audio controls preload="none" src="lines/16_7.wav"></audio><div class="du">3.17 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln flagged" data-id="16_8"><td class="id">16_8</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[relieved]</span> Twenty-nine hundred to go before the thirtieth. <span class="tag">[determined]</span> We&#x27;ve got a shot.</div>
+<div class="hd">heard: $2,900 to go before the 30th. We&#x27;ve got a shot!</div><div class="ch">thirtieth -&gt; thirty</div></td>
+<td><audio controls preload="none" src="lines/16_8.wav"></audio><div class="du">3.22 s · ben_thoughts_2</div></td><td><div class="fl">extra: dollars</div></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="16_9"><td class="id">16_9</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[elated]</span> Rosie. We&#x27;re open.</div>
+<div class="hd">heard: Rosie, we&#x27;re open!</div></td>
+<td><audio controls preload="none" src="lines/16_9.wav"></audio><div class="du">1.26 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="16_10"><td class="id">16_10</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[squealing]</span> We&#x27;re open!</div>
+<div class="hd">heard: We&#x27;re open!</div></td>
+<td><audio controls preload="none" src="lines/16_10.wav"></audio><div class="du">1.55 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 17 diner, evening: Gloria&#x27;s praise; coffee, not beer</td></tr><tr class="ln" data-id="17_1"><td class="id">17_1</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[loudly]</span> Everybody, look who it is. Frank Hale, sitting in my diner, sober.</div>
+<div class="hd">heard: Everybody, look who it is! Frank Hale, sitting in my diner, sober.</div></td>
+<td><audio controls preload="none" src="lines/17_1.wav"></audio><div class="du">4.46 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_2"><td class="id">17_2</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[proud]</span> This man fixed my car in ten minutes. You hear me? Ten.</div>
+<div class="hd">heard: This man fixed my car in ten minutes. You hear me? Ten.</div></td>
+<td><audio controls preload="none" src="lines/17_2.wav"></audio><div class="du">3.42 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_3"><td class="id">17_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[polite]</span> Coffee, please. Just coffee.</div>
+<div class="hd">heard: Coffee please, just coffee.</div></td>
+<td><audio controls preload="none" src="lines/17_3.wav"></audio><div class="du">1.38 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_4"><td class="id">17_4</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[amazed]</span> Coffee. Not beer. <span class="tag">[softly]</span> People are staring, and he isn&#x27;t angry.</div>
+<div class="hd">heard: Coffee not beer people are staring and he isn&#x27;t angry</div></td>
+<td><audio controls preload="none" src="lines/17_4.wav"></audio><div class="du">4.17 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_5"><td class="id">17_5</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[awed]</span> Mommy, this pancake is bigger than my head!</div>
+<div class="hd">heard: Mommy, this pancake is bigger than my head!</div></td>
+<td><audio controls preload="none" src="lines/17_5.wav"></audio><div class="du">2.70 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_6"><td class="id">17_6</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[laughs]</span> Then you&#x27;d better start eating, sweet pea.</div>
+<div class="hd">heard: Then you&#x27;d better start eating, sweet pea.</div></td>
+<td><audio controls preload="none" src="lines/17_6.wav"></audio><div class="du">2.32 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_7"><td class="id">17_7</td>
+<td><b style="color:#d64545">GLORIA</b> <span class="k">says</span><div class="tx"><span class="tag">[quietly]</span> Jen, honey. Whatever&#x27;s gotten into him… you keep your eyes open.</div>
+<div class="hd">heard: Jen, honey, whatever&#x27;s gotten into him, you keep your eyes open.</div></td>
+<td><audio controls preload="none" src="lines/17_7.wav"></audio><div class="du">3.68 s · gloria_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_8"><td class="id">17_8</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[touched]</span> She&#x27;s right. <span class="tag">[softly]</span> Eyes open. But maybe… not shut tight anymore.</div>
+<div class="hd">heard: She&#x27;s right eyes open, but maybe not shut tight anymore</div></td>
+<td><audio controls preload="none" src="lines/17_8.wav"></audio><div class="du">4.09 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="17_9"><td class="id">17_9</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[wistful]</span> My first night off in weeks. And it&#x27;s… nice?</div>
+<div class="hd">heard: My first night off in weeks, and it&#x27;s... nice?</div></td>
+<td><audio controls preload="none" src="lines/17_9.wav"></audio><div class="du">3.25 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="sc"><td colspan="5"># 18 driveway, sunset: the sign is lit; the toy rolls; the suitcase stays; the callback</td></tr><tr class="ln" data-id="18_1"><td class="id">18_1</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[excited]</span> Daddy, the sign! It&#x27;s lighting up!</div>
+<div class="hd">heard: Daddy, the sign! It&#x27;s lighting up!</div></td>
+<td><audio controls preload="none" src="lines/18_1.wav"></audio><div class="du">1.99 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_2"><td class="id">18_2</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[proud]</span> Hale Auto. Back on the wall where it belongs.</div>
+<div class="hd">heard: Hail Auto, back on the wall where it belongs!</div><div class="ch">hale -&gt; hail</div></td>
+<td><audio controls preload="none" src="lines/18_2.wav"></audio><div class="du">2.61 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_3"><td class="id">18_3</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[warmly]</span> Here, sweetheart. A new wheel. Try it.</div>
+<div class="hd">heard: Here sweetheart. A new wheel. Try it.</div></td>
+<td><audio controls preload="none" src="lines/18_3.wav"></audio><div class="du">2.07 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_4"><td class="id">18_4</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[delighted]</span> It rolls! Mommy, Daddy fixed my truck!</div>
+<div class="hd">heard: It rolls! Mommy! Daddy fixed my truck!</div></td>
+<td><audio controls preload="none" src="lines/18_4.wav"></audio><div class="du">3.25 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_5"><td class="id">18_5</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[emotional]</span> The wall is patched. My car runs. Her truck rolls.</div>
+<div class="hd">heard: The wall is patched. My car runs. Her truck rolls.</div></td>
+<td><audio controls preload="none" src="lines/18_5.wav"></audio><div class="du">3.69 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_6"><td class="id">18_6</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[softly]</span> Day three on the calendar.</div>
+<div class="hd">heard: Day three on the calendar.</div></td>
+<td><audio controls preload="none" src="lines/18_6.wav"></audio><div class="du">1.37 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_7"><td class="id">18_7</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[conflicted]</span> The thirtieth is still coming. The suitcase is still packed.</div>
+<div class="hd">heard: The 30th is still coming. The suitcase is still packed.</div><div class="ch">thirtieth -&gt; thirty</div></td>
+<td><audio controls preload="none" src="lines/18_7.wav"></audio><div class="du">3.12 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_8"><td class="id">18_8</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[hesitant]</span> I&#x27;m not unpacking it. <span class="tag">[quietly]</span> But I&#x27;m not carrying it to the car tonight, either.</div>
+<div class="hd">heard: I&#x27;m not unpacking it. but I&#x27;m not carrying it to the car tonight either.</div></td>
+<td><audio controls preload="none" src="lines/18_8.wav"></audio><div class="du">3.39 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_9"><td class="id">18_9</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[tearful]</span> Three days ago, I told her Daddy breaks things.</div>
+<div class="hd">heard: Three days ago, I told her daddy breaks things.</div></td>
+<td><audio controls preload="none" src="lines/18_9.wav"></audio><div class="du">2.67 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_10"><td class="id">18_10</td>
+<td><b style="color:#2a9d8f">JEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[whispers]</span> He fixes things now.</div>
+<div class="hd">heard: He fixes things now.</div></td>
+<td><audio controls preload="none" src="lines/18_10.wav"></audio><div class="du">1.43 s · jen_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_11"><td class="id">18_11</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[sober]</span> She doesn&#x27;t trust me. She shouldn&#x27;t. Not yet.</div>
+<div class="hd">heard: She doesn&#x27;t trust me. She shouldn&#x27;t. Not yet.</div></td>
+<td><audio controls preload="none" src="lines/18_11.wav"></audio><div class="du">2.79 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_12"><td class="id">18_12</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[tender]</span> Day three, Rosie. Tomorrow&#x27;s day four.</div>
+<div class="hd">heard: Day three, Rosie. Tomorrow&#x27;s day four.</div></td>
+<td><audio controls preload="none" src="lines/18_12.wav"></audio><div class="du">2.51 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_13"><td class="id">18_13</td>
+<td><b style="color:#e9c46a">ROSIE</b> <span class="k">says</span><div class="tx"><span class="tag">[sleepy]</span> Daddy? Will you still be fixed tomorrow?</div>
+<div class="hd">heard: Daddy? Will you still be fixed tomorrow?</div></td>
+<td><audio controls preload="none" src="lines/18_13.wav"></audio><div class="du">2.46 s · rosie_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_14"><td class="id">18_14</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">says</span><div class="tx"><span class="tag">[voice breaking]</span> I&#x27;m going to try every single day, sweetheart.</div>
+<div class="hd">heard: I&#x27;m going to try every single day, sweetheart.</div></td>
+<td><audio controls preload="none" src="lines/18_14.wav"></audio><div class="du">2.54 s · ben_said_1</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr><tr class="ln" data-id="18_15"><td class="id">18_15</td>
+<td><b style="color:#d9772b">BEN</b> <span class="k">thinks</span><div class="tx th"><span class="tag">[resolute]</span> And I&#x27;ll earn every one of them.</div>
+<div class="hd">heard: And I&#x27;ll earn every one of them.</div></td>
+<td><audio controls preload="none" src="lines/18_15.wav"></audio><div class="du">1.55 s · ben_thoughts_2</div></td><td></td>
+<td><label><input type="checkbox" class="rt"> retake</label><input class="nt" placeholder="note"></td></tr></table></main>
+<div id="out"><span style="color:#9aa0a8">Retakes:</span><textarea id="res" readonly></textarea><button id="cp">Copy</button></div>
+<script>
+const rows=[...document.querySelectorAll('tr.ln')];
+function upd(){document.getElementById('res').value=rows.filter(r=>r.querySelector('.rt').checked).map(r=>r.dataset.id+(r.querySelector('.nt').value?' ('+r.querySelector('.nt').value+')':'')).join('; ');}
+document.querySelectorAll('input').forEach(i=>i.oninput=upd);
+document.getElementById('only').onchange=e=>rows.forEach(r=>r.style.display=e.target.checked&&!r.classList.contains('flagged')?'none':'');
+document.getElementById('cp').onclick=()=>navigator.clipboard.writeText(document.getElementById('res').value);
+const auds=[...document.querySelectorAll('audio')];
+auds.forEach((a,i)=>a.onended=()=>{if(window.chain&&auds[i+1]){auds[i+1].scrollIntoView({block:'center'});auds[i+1].play();}});
+document.getElementById('all').onclick=()=>{window.chain=true;auds[0].play();};
+</script></body></html>

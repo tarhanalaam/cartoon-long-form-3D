@@ -1,0 +1,1744 @@
+{
+ "home": {
+  "rooms": {
+   "kitchen": [
+    -6.0,
+    -5.0,
+    0.0,
+    0.6
+   ],
+   "hallway": [
+    0.0,
+    -9.0,
+    1.8,
+    0.6
+   ],
+   "bathroom": [
+    1.8,
+    -4.6,
+    4.0,
+    -2.2
+   ],
+   "rosie_room": [
+    1.8,
+    -9.0,
+    5.6,
+    -4.6
+   ],
+   "garage": [
+    -12.2,
+    -7.4,
+    -6.0,
+    0.6
+   ],
+   "driveway": [
+    -22.0,
+    0.6,
+    10.0,
+    16.0
+   ]
+  },
+  "marks": {
+   "hallway.floor": {
+    "p": [
+     0.42,
+     0.0,
+     -4.3
+    ],
+    "yaw": 90,
+    "kind": "lie",
+    "note": "Ben lying along the wall under the hole, head toward -z"
+   },
+   "hallway.floor_sit": {
+    "p": [
+     0.4,
+     0.0,
+     -3.9
+    ],
+    "yaw": 90,
+    "kind": "stand",
+    "note": "Ben sitting up against the wall (sit pose on the floor)"
+   },
+   "hallway.jen": {
+    "p": [
+     0.9,
+     0.0,
+     -0.3
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "Jen just inside the front door, facing down the hall"
+   },
+   "hallway.rosie_behind": {
+    "p": [
+     0.6,
+     0.0,
+     0.05
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "half behind Jen"
+   },
+   "hallway.window": {
+    "p": [
+     0.9,
+     0.0,
+     -8.45
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "Ben facing the dark end window (reflection)"
+   },
+   "hallway.patch": {
+    "p": [
+     0.5,
+     0.0,
+     -4.3
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "Ben facing the hole"
+   },
+   "hallway.mid": {
+    "p": [
+     0.9,
+     0.0,
+     -3.0
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "hallway.watch": {
+    "p": [
+     0.3,
+     0.0,
+     -2.8
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "Jen at the kitchen opening edge, watching the back door (sc. 11)"
+   },
+   "hallway.rosie_door": {
+    "p": [
+     1.3,
+     0.0,
+     -5.8
+    ],
+    "yaw": 90,
+    "kind": "stand",
+    "note": "outside Rosie's door, facing it"
+   },
+   "hallway.bath_door": {
+    "p": [
+     1.3,
+     0.0,
+     -3.8
+    ],
+    "yaw": 90,
+    "kind": "stand"
+   },
+   "hallway.cam": {
+    "p": [
+     0.9,
+     1.55,
+     0.25
+    ],
+    "yaw": -179.2,
+    "kind": "cam",
+    "look": [
+     0.8,
+     0.9,
+     -6.5
+    ],
+    "fov": 55,
+    "note": "main wide from the front door down the hall"
+   },
+   "hallway.cam_rev": {
+    "p": [
+     0.9,
+     1.55,
+     -8.6
+    ],
+    "yaw": 0.0,
+    "kind": "cam",
+    "look": [
+     0.9,
+     1.0,
+     0.4
+    ],
+    "fov": 50,
+    "note": "reverse from the end window to the front door"
+   },
+   "hallway.cam_low": {
+    "p": [
+     1.55,
+     0.45,
+     -1.6
+    ],
+    "yaw": -157.7,
+    "kind": "cam",
+    "look": [
+     0.4,
+     0.55,
+     -4.4
+    ],
+    "fov": 52,
+    "note": "low over Ben on the floor"
+   },
+   "hallway.cam_jen": {
+    "p": [
+     0.55,
+     1.45,
+     -3.7
+    ],
+    "yaw": 7.3,
+    "kind": "cam",
+    "look": [
+     1.0,
+     1.4,
+     -0.2
+    ],
+    "fov": 45,
+    "note": "single on the front door from the hole"
+   },
+   "hallway.cam_kitchen": {
+    "p": [
+     0.9,
+     1.5,
+     -2.0
+    ],
+    "yaw": -139.6,
+    "kind": "cam",
+    "look": [
+     -1.65,
+     1.1,
+     -5.0
+    ],
+    "fov": 52,
+    "note": "over Jen at the opening to the back door"
+   },
+   "hallway.cam_hole": {
+    "p": [
+     0.85,
+     1.18,
+     -4.31
+    ],
+    "yaw": -90.0,
+    "kind": "cam",
+    "look": [
+     0.06,
+     1.14,
+     -4.31
+    ],
+    "fov": 40,
+    "note": "insert: the hole / the patch"
+   },
+   "hallway.cam_bottle": {
+    "p": [
+     1.0,
+     0.8,
+     -3.2
+    ],
+    "yaw": -140.7,
+    "kind": "cam",
+    "look": [
+     0.55,
+     0.1,
+     -3.75
+    ],
+    "fov": 40,
+    "note": "insert: the bottle on the floor, 3/4 from above"
+   },
+   "hallway.cam_window": {
+    "p": [
+     1.3,
+     1.6,
+     -7.9
+    ],
+    "yaw": -160.0,
+    "kind": "cam",
+    "look": [
+     0.9,
+     1.5,
+     -9.0
+    ],
+    "fov": 38,
+    "note": "reflection ECU from beside Ben's head (mirrored card behind the glass)"
+   },
+   "hallway.cam_keys": {
+    "p": [
+     1.0,
+     0.95,
+     -7.2
+    ],
+    "yaw": 38.7,
+    "kind": "cam",
+    "look": [
+     1.6,
+     0.02,
+     -6.45
+    ],
+    "fov": 42,
+    "note": "insert: keys + wallet outside Rosie's door"
+   },
+   "hallway.cam_console": {
+    "p": [
+     0.75,
+     1.3,
+     -0.3
+    ],
+    "yaw": -90.0,
+    "kind": "cam",
+    "look": [
+     0.22,
+     0.78,
+     -0.3
+    ],
+    "fov": 42,
+    "note": "insert: keys + wallet on the console"
+   },
+   "kitchen.sink": {
+    "p": [
+     -4.6,
+     0.0,
+     -3.95
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "kitchen.counter": {
+    "p": [
+     -5.0,
+     0.0,
+     -3.1
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "facing the L-counter (notice, pills)"
+   },
+   "kitchen.fridge": {
+    "p": [
+     -3.25,
+     0.0,
+     -3.65
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "kitchen.table_ben": {
+    "p": [
+     -4.2,
+     0.47,
+     -3.0
+    ],
+    "yaw": 0,
+    "kind": "sit"
+   },
+   "kitchen.table_jen": {
+    "p": [
+     -5.15,
+     0.47,
+     -2.25
+    ],
+    "yaw": 90,
+    "kind": "sit"
+   },
+   "kitchen.table_rosie": {
+    "p": [
+     -3.25,
+     0.6,
+     -2.25
+    ],
+    "yaw": -90,
+    "kind": "sit",
+    "note": "higher seat (booster)"
+   },
+   "kitchen.table_stand": {
+    "p": [
+     -4.2,
+     0.0,
+     -1.3
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "standing at the front of the table"
+   },
+   "kitchen.back_door": {
+    "p": [
+     -1.65,
+     0.0,
+     -4.3
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "inside the back door, facing out"
+   },
+   "kitchen.back_door_out": {
+    "p": [
+     -1.65,
+     0.0,
+     -5.55
+    ],
+    "yaw": 0,
+    "kind": "stand",
+    "note": "Ray on the back step, facing in"
+   },
+   "kitchen.side_door": {
+    "p": [
+     -5.4,
+     0.0,
+     -1.95
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "at the garage door, facing it"
+   },
+   "kitchen.sofa_1": {
+    "p": [
+     -2.1,
+     0.45,
+     -0.05
+    ],
+    "yaw": 180,
+    "kind": "sit"
+   },
+   "kitchen.sofa_2": {
+    "p": [
+     -1.2,
+     0.45,
+     -0.05
+    ],
+    "yaw": 180,
+    "kind": "sit"
+   },
+   "kitchen.living": {
+    "p": [
+     -1.6,
+     0.0,
+     -2.4
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "kitchen.opening": {
+    "p": [
+     -0.5,
+     0.0,
+     -2.2
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "kitchen.cam": {
+    "p": [
+     -0.3,
+     1.6,
+     -0.65
+    ],
+    "yaw": -133.8,
+    "kind": "cam",
+    "look": [
+     -4.0,
+     0.95,
+     -4.2
+    ],
+    "fov": 58,
+    "note": "main wide: kitchen + back door"
+   },
+   "kitchen.cam_rev": {
+    "p": [
+     -4.6,
+     1.5,
+     -4.1
+    ],
+    "yaw": 34.3,
+    "kind": "cam",
+    "look": [
+     -1.6,
+     1.0,
+     0.3
+    ],
+    "fov": 55,
+    "note": "reverse from the sink to the couch + front windows"
+   },
+   "kitchen.cam_table": {
+    "p": [
+     -4.2,
+     1.35,
+     -0.6
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -4.2,
+     1.0,
+     -3.4
+    ],
+    "fov": 48,
+    "note": "frontal on the table"
+   },
+   "kitchen.cam_backdoor": {
+    "p": [
+     -0.9,
+     1.5,
+     -2.3
+    ],
+    "yaw": -163.1,
+    "kind": "cam",
+    "look": [
+     -1.75,
+     1.2,
+     -5.1
+    ],
+    "fov": 50,
+    "note": "doorway two-shot at the back door"
+   },
+   "kitchen.cam_ray": {
+    "p": [
+     -1.6,
+     1.5,
+     -3.0
+    ],
+    "yaw": -178.9,
+    "kind": "cam",
+    "look": [
+     -1.65,
+     1.35,
+     -5.6
+    ],
+    "fov": 45,
+    "note": "Ray in the back doorway"
+   },
+   "kitchen.cam_opening": {
+    "p": [
+     -4.5,
+     1.5,
+     -1.2
+    ],
+    "yaw": 106.3,
+    "kind": "cam",
+    "look": [
+     0.3,
+     1.4,
+     -2.6
+    ],
+    "fov": 48,
+    "note": "Jen at the hallway opening, seen from the kitchen"
+   },
+   "kitchen.cam_living": {
+    "p": [
+     -1.6,
+     1.4,
+     -3.6
+    ],
+    "yaw": 0.0,
+    "kind": "cam",
+    "look": [
+     -1.6,
+     0.8,
+     0.4
+    ],
+    "fov": 52,
+    "note": "frontal on the couch"
+   },
+   "kitchen.cam_calendar": {
+    "p": [
+     -3.25,
+     1.45,
+     -3.55
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -3.25,
+     1.44,
+     -4.27
+    ],
+    "fov": 40,
+    "note": "insert: the sober calendar on the fridge"
+   },
+   "kitchen.cam_cereal": {
+    "p": [
+     -5.15,
+     1.8,
+     -4.0
+    ],
+    "yaw": -152.1,
+    "kind": "cam",
+    "look": [
+     -5.6,
+     1.68,
+     -4.85
+    ],
+    "fov": 42,
+    "note": "insert: the bottles behind the cereal"
+   },
+   "kitchen.cam_notice": {
+    "p": [
+     -5.65,
+     1.5,
+     -3.05
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -5.65,
+     0.92,
+     -3.62
+    ],
+    "fov": 36,
+    "note": "insert: the red notice, top-down-ish"
+   },
+   "kitchen.cam_counter": {
+    "p": [
+     -5.5,
+     1.55,
+     -2.45
+    ],
+    "yaw": -170.0,
+    "kind": "cam",
+    "look": [
+     -5.65,
+     0.92,
+     -3.3
+    ],
+    "fov": 44,
+    "note": "insert: notice + leaflet + pills on the counter"
+   },
+   "kitchen.cam_sink": {
+    "p": [
+     -4.6,
+     1.6,
+     -4.0
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -4.6,
+     0.9,
+     -4.65
+    ],
+    "fov": 42,
+    "note": "insert: the sink"
+   },
+   "kitchen.cam_letter": {
+    "p": [
+     -4.0,
+     1.35,
+     -1.55
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -4.0,
+     0.76,
+     -2.15
+    ],
+    "fov": 40,
+    "note": "insert: the Child Services letter on the table"
+   },
+   "kitchen.cam_couch": {
+    "p": [
+     -1.2,
+     0.95,
+     -1.9
+    ],
+    "yaw": 19.2,
+    "kind": "cam",
+    "look": [
+     -0.8,
+     0.2,
+     -0.75
+    ],
+    "fov": 46,
+    "note": "insert: bottles by the couch"
+   },
+   "kitchen.cam_sixpack": {
+    "p": [
+     -1.6,
+     1.3,
+     -3.9
+    ],
+    "yaw": 173.3,
+    "kind": "cam",
+    "look": [
+     -1.4,
+     0.3,
+     -5.6
+    ],
+    "fov": 40,
+    "note": "insert: the six-pack on the back step (door open)"
+   },
+   "bathroom.mirror": {
+    "p": [
+     3.25,
+     0.0,
+     -3.02
+    ],
+    "yaw": 90,
+    "kind": "stand",
+    "note": "Ben facing the mirror (+x)"
+   },
+   "bathroom.door": {
+    "p": [
+     2.3,
+     0.0,
+     -3.8
+    ],
+    "yaw": 90,
+    "kind": "stand"
+   },
+   "bathroom.cam": {
+    "p": [
+     2.05,
+     1.5,
+     -2.45
+    ],
+    "yaw": 114.7,
+    "kind": "cam",
+    "look": [
+     3.9,
+     1.2,
+     -3.3
+    ],
+    "fov": 55,
+    "note": "wide from the door corner"
+   },
+   "bathroom.cam_mirror": {
+    "p": [
+     2.65,
+     1.55,
+     -2.7
+    ],
+    "yaw": 104.1,
+    "kind": "cam",
+    "look": [
+     3.92,
+     1.5,
+     -3.02
+    ],
+    "fov": 42,
+    "note": "mirror shot from beside Ben's head"
+   },
+   "bathroom.cam_single": {
+    "p": [
+     3.8,
+     1.45,
+     -3.75
+    ],
+    "yaw": -36.3,
+    "kind": "cam",
+    "look": [
+     3.25,
+     1.4,
+     -3.0
+    ],
+    "fov": 45,
+    "note": "single on Ben from the mirror wall"
+   },
+   "rosie_room.bed": {
+    "p": [
+     2.75,
+     0.48,
+     -7.9
+    ],
+    "yaw": 90,
+    "kind": "sit",
+    "note": "sitting on the bed edge facing +x"
+   },
+   "rosie_room.bed_lie": {
+    "p": [
+     2.4,
+     0.48,
+     -8.2
+    ],
+    "yaw": 0,
+    "kind": "lie",
+    "note": "lying, head toward -z"
+   },
+   "rosie_room.chair": {
+    "p": [
+     4.3,
+     0.38,
+     -5.2
+    ],
+    "yaw": 180,
+    "kind": "sit"
+   },
+   "rosie_room.closet": {
+    "p": [
+     4.5,
+     0.0,
+     -7.08
+    ],
+    "yaw": 90,
+    "kind": "stand",
+    "note": "facing the closet"
+   },
+   "rosie_room.door": {
+    "p": [
+     2.4,
+     0.0,
+     -5.8
+    ],
+    "yaw": 90,
+    "kind": "stand",
+    "note": "just inside the door"
+   },
+   "rosie_room.floor": {
+    "p": [
+     3.6,
+     0.0,
+     -7.2
+    ],
+    "yaw": 0,
+    "kind": "stand",
+    "note": "Rosie on the rug with the toy"
+   },
+   "rosie_room.cam": {
+    "p": [
+     2.15,
+     1.45,
+     -4.95
+    ],
+    "yaw": 144.6,
+    "kind": "cam",
+    "look": [
+     4.6,
+     0.8,
+     -8.4
+    ],
+    "fov": 60,
+    "note": "wide from the door corner"
+   },
+   "rosie_room.cam_rev": {
+    "p": [
+     5.1,
+     1.3,
+     -8.6
+    ],
+    "yaw": -38.9,
+    "kind": "cam",
+    "look": [
+     2.2,
+     1.0,
+     -5.0
+    ],
+    "fov": 55,
+    "note": "reverse toward the door"
+   },
+   "rosie_room.cam_bed": {
+    "p": [
+     4.4,
+     1.2,
+     -6.4
+    ],
+    "yaw": -133.4,
+    "kind": "cam",
+    "look": [
+     2.6,
+     0.9,
+     -8.1
+    ],
+    "fov": 48,
+    "note": "frontal-ish on the bed"
+   },
+   "rosie_room.cam_suitcase": {
+    "p": [
+     4.25,
+     1.3,
+     -6.75
+    ],
+    "yaw": 107.4,
+    "kind": "cam",
+    "look": [
+     5.3,
+     0.2,
+     -7.08
+    ],
+    "fov": 44,
+    "note": "insert: the suitcase in the open closet"
+   },
+   "rosie_room.cam_toy": {
+    "p": [
+     3.75,
+     0.65,
+     -6.35
+    ],
+    "yaw": -149.0,
+    "kind": "cam",
+    "look": [
+     3.45,
+     0.05,
+     -6.85
+    ],
+    "fov": 40,
+    "note": "insert: the toy truck + loose wheel"
+   },
+   "garage.truck_front": {
+    "p": [
+     -10.2,
+     0.0,
+     -0.15
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "in front of the truck's nose, facing it"
+   },
+   "garage.truck_side": {
+    "p": [
+     -8.6,
+     0.0,
+     -1.4
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "beside the open hood, facing the engine"
+   },
+   "garage.bench": {
+    "p": [
+     -7.6,
+     0.0,
+     -6.0
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "at the workbench, facing it"
+   },
+   "garage.rosie_tools": {
+    "p": [
+     -6.75,
+     0.0,
+     -6.1
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "Rosie at the bench end (the purple wrench)"
+   },
+   "garage.tarp": {
+    "p": [
+     -8.6,
+     0.0,
+     -2.6
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "beside the tarp, facing the truck"
+   },
+   "garage.side_door": {
+    "p": [
+     -6.6,
+     0.0,
+     -1.95
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "just inside the side door"
+   },
+   "garage.door_in": {
+    "p": [
+     -9.1,
+     0.0,
+     -0.2
+    ],
+    "yaw": 0,
+    "kind": "stand",
+    "note": "just inside the roll-up door"
+   },
+   "garage.sign": {
+    "p": [
+     -7.6,
+     0.0,
+     -3.7
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "garage.cam": {
+    "p": [
+     -6.8,
+     1.6,
+     0.2
+    ],
+    "yaw": -142.3,
+    "kind": "cam",
+    "look": [
+     -10.2,
+     1.0,
+     -4.2
+    ],
+    "fov": 58,
+    "note": "wide from the roll-up door corner: truck + bench"
+   },
+   "garage.cam_rev": {
+    "p": [
+     -6.9,
+     1.5,
+     -6.3
+    ],
+    "yaw": -21.4,
+    "kind": "cam",
+    "look": [
+     -9.6,
+     1.1,
+     0.6
+    ],
+    "fov": 55,
+    "note": "reverse from the bench to the roll-up door"
+   },
+   "garage.cam_bay": {
+    "p": [
+     -6.6,
+     1.4,
+     -0.6
+    ],
+    "yaw": -107.9,
+    "kind": "cam",
+    "look": [
+     -9.7,
+     1.0,
+     -1.6
+    ],
+    "fov": 50,
+    "note": "two-shot at the truck's nose"
+   },
+   "garage.cam_engine": {
+    "p": [
+     -8.4,
+     1.9,
+     -1.35
+    ],
+    "yaw": -90.0,
+    "kind": "cam",
+    "look": [
+     -10.2,
+     0.95,
+     -1.35
+    ],
+    "fov": 44,
+    "note": "insert: the engine from the side (front-hinged hood)"
+   },
+   "garage.cam_sign": {
+    "p": [
+     -7.6,
+     1.7,
+     -3.3
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -7.6,
+     0.05,
+     -4.4
+    ],
+    "fov": 46,
+    "note": "insert: the sign face-down on the floor"
+   },
+   "garage.cam_tools": {
+    "p": [
+     -7.6,
+     1.55,
+     -6.0
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -7.6,
+     0.95,
+     -6.95
+    ],
+    "fov": 46,
+    "note": "insert: Ben's father's tools + the purple wrench"
+   },
+   "garage.cam_tarp": {
+    "p": [
+     -6.8,
+     1.3,
+     0.1
+    ],
+    "yaw": -130.5,
+    "kind": "cam",
+    "look": [
+     -10.2,
+     1.1,
+     -2.8
+    ],
+    "fov": 52,
+    "note": "the tarp-covered truck"
+   },
+   "driveway.gloria_car": {
+    "p": [
+     -8.0,
+     0.0,
+     9.0
+    ],
+    "yaw": 0,
+    "kind": "stand",
+    "note": "on the sidewalk beside Gloria's open hood, facing the car"
+   },
+   "driveway.jen_car": {
+    "p": [
+     -12.3,
+     0.0,
+     2.7
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "beside Jen's open hood, facing the engine"
+   },
+   "driveway.curb": {
+    "p": [
+     -10.0,
+     0.0,
+     8.7
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "on the sidewalk by Gloria's car, facing the house"
+   },
+   "driveway.sign_mount": {
+    "p": [
+     -9.1,
+     0.0,
+     1.2
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "under the sign, facing the facade"
+   },
+   "driveway.garage_door": {
+    "p": [
+     -9.1,
+     0.0,
+     1.0
+    ],
+    "yaw": 0,
+    "kind": "stand",
+    "note": "in the roll-up doorway, facing out"
+   },
+   "driveway.apron": {
+    "p": [
+     -8.4,
+     0.0,
+     3.5
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "on the apron facing the garage"
+   },
+   "driveway.front_path": {
+    "p": [
+     0.9,
+     0.0,
+     2.2
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "driveway.cam": {
+    "p": [
+     -5.2,
+     1.9,
+     14.8
+    ],
+    "yaw": -168.1,
+    "kind": "cam",
+    "look": [
+     -8.2,
+     1.5,
+     0.6
+    ],
+    "fov": 52,
+    "note": "wide from the street: facade, sign, both cars"
+   },
+   "driveway.cam_rev": {
+    "p": [
+     -9.6,
+     1.5,
+     -0.3
+    ],
+    "yaw": 4.7,
+    "kind": "cam",
+    "look": [
+     -8.8,
+     1.0,
+     9.5
+    ],
+    "fov": 55,
+    "note": "from inside the garage door out to the curb"
+   },
+   "driveway.cam_door": {
+    "p": [
+     -8.5,
+     1.5,
+     5.2
+    ],
+    "yaw": -172.2,
+    "kind": "cam",
+    "look": [
+     -9.1,
+     1.2,
+     0.8
+    ],
+    "fov": 50,
+    "note": "doorway two-shot at the roll-up door"
+   },
+   "driveway.cam_jen_car": {
+    "p": [
+     -11.0,
+     1.5,
+     0.95
+    ],
+    "yaw": -49.1,
+    "kind": "cam",
+    "look": [
+     -13.6,
+     1.0,
+     3.2
+    ],
+    "fov": 50,
+    "note": "Jen's car two-shot"
+   },
+   "driveway.cam_sign_lit": {
+    "p": [
+     -9.1,
+     2.1,
+     4.0
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     -9.1,
+     3.05,
+     0.7
+    ],
+    "fov": 36,
+    "note": "insert: the HALE AUTO sign over the door"
+   },
+   "driveway.cam_car_engine": {
+    "p": [
+     -8.0,
+     1.85,
+     8.85
+    ],
+    "yaw": 0.0,
+    "kind": "cam",
+    "look": [
+     -8.0,
+     0.65,
+     10.7
+    ],
+    "fov": 44,
+    "note": "insert: Gloria's engine from the sidewalk side"
+   },
+   "driveway.cam_jen_engine": {
+    "p": [
+     -11.9,
+     1.85,
+     2.7
+    ],
+    "yaw": -90.0,
+    "kind": "cam",
+    "look": [
+     -13.7,
+     0.75,
+     2.7
+    ],
+    "fov": 44,
+    "note": "insert: Jen's engine from the side"
+   }
+  },
+  "spots": {
+   "hole_patch": {
+    "p": [
+     0.066,
+     0.92,
+     -4.31
+    ],
+    "room": "hallway"
+   },
+   "keys": {
+    "p": [
+     0.22,
+     0.78,
+     -0.45
+    ],
+    "room": "hallway"
+   },
+   "wallet": {
+    "p": [
+     0.22,
+     0.78,
+     -0.1
+    ],
+    "room": "hallway"
+   },
+   "bottle_6": {
+    "p": [
+     0.55,
+     0.0,
+     -3.75
+    ],
+    "room": "hallway"
+   },
+   "spackle": {
+    "p": [
+     0.3,
+     0.0,
+     -5.0
+    ],
+    "room": "hallway"
+   },
+   "keys_rosie_door": {
+    "p": [
+     1.62,
+     0.0,
+     -6.45
+    ],
+    "room": "hallway",
+    "note": "floor outside Rosie's door: keys + wallet (sc. 3)"
+   },
+   "calendar_day1": {
+    "p": [
+     -3.25,
+     1.24,
+     -4.268
+    ],
+    "room": "kitchen"
+   },
+   "calendar_day2": {
+    "p": [
+     -3.25,
+     1.24,
+     -4.267
+    ],
+    "room": "kitchen"
+   },
+   "calendar_day3": {
+    "p": [
+     -3.25,
+     1.24,
+     -4.265
+    ],
+    "room": "kitchen"
+   },
+   "bottle_3": {
+    "p": [
+     -5.82,
+     1.53,
+     -4.87
+    ],
+    "room": "kitchen"
+   },
+   "bottle_4": {
+    "p": [
+     -5.59,
+     1.53,
+     -4.87
+    ],
+    "room": "kitchen"
+   },
+   "bottle_5": {
+    "p": [
+     -5.37,
+     1.53,
+     -4.87
+    ],
+    "room": "kitchen"
+   },
+   "plate_1": {
+    "p": [
+     -4.2,
+     0.76,
+     -2.55
+    ],
+    "room": "kitchen"
+   },
+   "plate_2": {
+    "p": [
+     -4.6,
+     0.76,
+     -2.25
+    ],
+    "room": "kitchen"
+   },
+   "plate_3": {
+    "p": [
+     -3.8,
+     0.76,
+     -2.25
+    ],
+    "room": "kitchen"
+   },
+   "bottle_1": {
+    "p": [
+     -0.45,
+     0.0,
+     -0.6
+    ],
+    "room": "kitchen"
+   },
+   "bottle_2": {
+    "p": [
+     -1.5,
+     0.42,
+     -1.2
+    ],
+    "room": "kitchen"
+   },
+   "notice": {
+    "p": [
+     -5.65,
+     0.92,
+     -3.6
+    ],
+    "room": "kitchen"
+   },
+   "letter": {
+    "p": [
+     -4.0,
+     0.76,
+     -2.15
+    ],
+    "room": "kitchen"
+   },
+   "leaflet": {
+    "p": [
+     -5.65,
+     0.92,
+     -3.08
+    ],
+    "room": "kitchen"
+   },
+   "pill_bottle": {
+    "p": [
+     -5.55,
+     0.92,
+     -2.88
+    ],
+    "room": "kitchen"
+   },
+   "sixpack": {
+    "p": [
+     -1.4,
+     0.0,
+     -5.6
+    ],
+    "room": "kitchen"
+   },
+   "suitcase": {
+    "p": [
+     5.3,
+     0.0,
+     -7.08
+    ],
+    "room": "rosie_room"
+   },
+   "toy_truck": {
+    "p": [
+     3.4,
+     0.012,
+     -6.9
+    ],
+    "room": "rosie_room"
+   },
+   "toy_wheel": {
+    "p": [
+     3.62,
+     0.012,
+     -6.68
+    ],
+    "room": "rosie_room"
+   },
+   "toy_wheel_on": {
+    "p": [
+     3.52,
+     0.04,
+     -6.8
+    ],
+    "room": "rosie_room",
+    "note": "where the wheel sits when mounted (front right axle)"
+   },
+   "tarp": {
+    "p": [
+     -10.2,
+     0.0,
+     -3.65
+    ],
+    "room": "garage"
+   },
+   "wrench": {
+    "p": [
+     -7.4,
+     0.92,
+     -6.85
+    ],
+    "room": "garage"
+   },
+   "sign_floor": {
+    "p": [
+     -7.6,
+     0.0,
+     -4.4
+    ],
+    "room": "garage"
+   },
+   "sign_wall": {
+    "p": [
+     -9.1,
+     2.75,
+     0.69
+    ],
+    "room": "driveway"
+   },
+   "gloria_car": {
+    "p": [
+     -9.4,
+     -0.16,
+     10.7
+    ],
+    "room": "driveway"
+   }
+  }
+ },
+ "diner": {
+  "rooms": {
+   "diner": [
+    194.0,
+    -6.0,
+    206.0,
+    2.0
+   ]
+  },
+  "marks": {
+   "diner.booth_jen": {
+    "p": [
+     194.75,
+     0.45,
+     -3.4
+    ],
+    "yaw": 0,
+    "kind": "sit",
+    "note": "rear bench (faces the camera), left"
+   },
+   "diner.booth_rosie": {
+    "p": [
+     195.55,
+     0.45,
+     -3.4
+    ],
+    "yaw": 0,
+    "kind": "sit",
+    "note": "rear bench, middle (lead adds a booster lift)"
+   },
+   "diner.booth_ben": {
+    "p": [
+     196.35,
+     0.45,
+     -3.4
+    ],
+    "yaw": 0,
+    "kind": "sit",
+    "note": "rear bench, right"
+   },
+   "diner.booth_front": {
+    "p": [
+     195.5,
+     0.45,
+     -1.85
+    ],
+    "yaw": 180,
+    "kind": "sit",
+    "note": "front bench (back to the camera)"
+   },
+   "diner.booth_stand": {
+    "p": [
+     197.4,
+     0.0,
+     -2.6
+    ],
+    "yaw": -90,
+    "kind": "stand",
+    "note": "Gloria standing at the booth end"
+   },
+   "diner.counter_gloria": {
+    "p": [
+     201.4,
+     0.0,
+     -4.9
+    ],
+    "yaw": 0,
+    "kind": "stand",
+    "note": "Gloria behind the counter"
+   },
+   "diner.extra_1": {
+    "p": [
+     199.4,
+     0.76,
+     -3.3
+    ],
+    "yaw": 180,
+    "kind": "sit",
+    "note": "regular on a stool (back to the counter is fine: extras)"
+   },
+   "diner.extra_2": {
+    "p": [
+     200.4,
+     0.76,
+     -3.3
+    ],
+    "yaw": 180,
+    "kind": "sit"
+   },
+   "diner.extra_3": {
+    "p": [
+     203.6,
+     0.0,
+     -2.6
+    ],
+    "yaw": 180,
+    "kind": "stand",
+    "note": "a regular standing near the counter"
+   },
+   "diner.door": {
+    "p": [
+     205.4,
+     0.0,
+     0.1
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "diner.cam": {
+    "p": [
+     204.8,
+     1.6,
+     1.5
+    ],
+    "yaw": -129.4,
+    "kind": "cam",
+    "look": [
+     197.5,
+     1.0,
+     -4.5
+    ],
+    "fov": 55,
+    "note": "main wide: booths, counter, menu"
+   },
+   "diner.cam_booth": {
+    "p": [
+     195.55,
+     1.45,
+     -0.4
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     195.55,
+     0.95,
+     -3.4
+    ],
+    "fov": 50,
+    "note": "frontal three-shot of the rear booth bench"
+   },
+   "diner.cam_counter": {
+    "p": [
+     196.9,
+     1.5,
+     -2.2
+    ],
+    "yaw": 115.2,
+    "kind": "cam",
+    "look": [
+     202.0,
+     1.3,
+     -4.6
+    ],
+    "fov": 50,
+    "note": "from the booth to the counter (Gloria)"
+   },
+   "diner.cam_rev": {
+    "p": [
+     201.5,
+     1.5,
+     -5.0
+    ],
+    "yaw": -36.9,
+    "kind": "cam",
+    "look": [
+     197.0,
+     1.1,
+     1.0
+    ],
+    "fov": 55,
+    "note": "reverse from behind the counter to the windows"
+   },
+   "diner.cam_mug": {
+    "p": [
+     195.0,
+     1.12,
+     -2.05
+    ],
+    "yaw": 153.4,
+    "kind": "cam",
+    "look": [
+     195.25,
+     0.8,
+     -2.55
+    ],
+    "fov": 40,
+    "note": "insert: the coffee mug"
+   },
+   "diner.cam_pancakes": {
+    "p": [
+     196.15,
+     1.25,
+     -2.0
+    ],
+    "yaw": -161.6,
+    "kind": "cam",
+    "look": [
+     195.95,
+     0.85,
+     -2.6
+    ],
+    "fov": 42,
+    "note": "insert: the pancake stack"
+   },
+   "diner.cam_menu": {
+    "p": [
+     201.5,
+     1.9,
+     -3.6
+    ],
+    "yaw": 180.0,
+    "kind": "cam",
+    "look": [
+     201.5,
+     2.25,
+     -5.95
+    ],
+    "fov": 42,
+    "note": "insert: the menu board"
+   }
+  },
+  "spots": {
+   "mug_ben": {
+    "p": [
+     195.25,
+     0.77,
+     -2.55
+    ],
+    "room": "diner"
+   },
+   "pancakes": {
+    "p": [
+     195.95,
+     0.77,
+     -2.6
+    ],
+    "room": "diner"
+   }
+  }
+ }
+}

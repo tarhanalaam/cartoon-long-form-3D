@@ -1,0 +1,32 @@
+[
+ {
+  "who": "jen",
+  "voice_id": "roYauZ4bOLAKvVZTPLre",
+  "prompt": "[frightened] He's awake. Oh no. He's awake.\n\n[trembling voice] Don't look at his hands. Don't say a word.\n\n[cold] If she has one scratch, I'm calling the police.\n\n[tearful] Three days ago, I told her Daddy breaks things.\n\n[whispers] He fixes things now.",
+  "chars": 253
+ },
+ {
+  "who": "ben",
+  "voice_id": "pCL8Ua4MoAGISUaDmw69",
+  "prompt": "[stunned] Yesterday I was Ben. Thirty-one. I fix engines, and I've never had a drink in my life.\n\n[quietly] Frank. She's scared of Frank. [voice breaking] And I'm Frank.\n\n[devastated] I'm him. I'm the man my father was.\n\n[firmly] I'm done, Ray. I'll pay the tab. But I'm done.",
+  "chars": 276
+ },
+ {
+  "who": "rosie",
+  "voice_id": "Nggzl2QAXh3OijoXD116",
+  "prompt": "[whispers] Mommy… is Daddy mad again?\n\n[excited] Can I help? I know where the purple wrench is!\n\n[delighted] It rolls! Mommy, Daddy fixed my truck!",
+  "chars": 147
+ },
+ {
+  "who": "gloria",
+  "voice_id": "0Dvipv2dq3aPxwjmdIBO",
+  "prompt": "[scoffing] Frank Hale fixing something? I'll believe it when it runs.\n\n[quietly] Jen, honey. Whatever's gotten into him… you keep your eyes open.",
+  "chars": 145
+ },
+ {
+  "who": "ray",
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+  "prompt": "[teasing] You look like death, buddy. One cold one'll fix that right up.\n\n[laughs] Done? You? [mocking] I'll give it a week.",
+  "chars": 124
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "kind": "phone",
+  "start": 12,
+  "end": 20,
+  "screen": {
+   "type": "dana_text"
+  }
+ },
+ {
+  "kind": "phone",
+  "start": 22,
+  "end": 30,
+  "screen": {
+   "type": "ray_text"
+  }
+ },
+ {
+  "kind": "phone",
+  "start": 32,
+  "end": 40,
+  "screen": {
+   "type": "clinic_appt"
+  }
+ },
+ {
+  "kind": "phone",
+  "start": 42,
+  "end": 50,
+  "screen": {
+   "type": "bank_balance"
+  }
+ },
+ {
+  "kind": "phone",
+  "start": 52,
+  "end": 62,
+  "screen": {
+   "type": "neighbors_post"
+  }
+ },
+ {
+  "kind": "phone",
+  "start": 64,
+  "end": 72,
+  "screen": {
+   "type": "bookings"
+  }
+ },
+ {
+  "kind": "phone",
+  "start": 74,
+  "end": 82,
+  "screen": {
+   "type": "balance_roll"
+  }
+ },
+ {
+  "kind": "phone",
+  "start": 84,
+  "end": 92,
+  "screen": {
+   "type": "balance_roll",
+   "from": 11.4,
+   "to": 71.4,
+   "credit": {
+    "from": "Gloria",
+    "amount": 60,
+    "memo": "For the car"
+   }
+  }
+ },
+ {
+  "kind": "endcard",
+  "start": 96,
+  "part": 2
+ }
+]

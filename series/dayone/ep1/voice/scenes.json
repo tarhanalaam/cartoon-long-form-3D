@@ -1,0 +1,186 @@
+{
+ "total": 640.537,
+ "endCard": 637.537,
+ "scenes": [
+  {
+   "scene": 1,
+   "place": "hallway",
+   "time": "night",
+   "goal": "Ben wakes on the floor; Jen and Rosie are afraid of him; the premise lands",
+   "start": 0.0,
+   "fadeIn": 0.47,
+   "end": 66.41,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 2,
+   "place": "kitchen",
+   "time": "night",
+   "goal": "the house tells Frank's story",
+   "start": 66.41,
+   "fadeIn": 0.3,
+   "end": 90.297,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 3,
+   "place": "rosie_room",
+   "time": "night",
+   "goal": "Jen's plan; Rosie's broken toy; Ben leaves his keys",
+   "start": 90.297,
+   "fadeIn": 0.3,
+   "end": 147.116,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 4,
+   "place": "bathroom",
+   "time": "night",
+   "goal": "Ben accepts the body and says his plan",
+   "start": 147.116,
+   "fadeIn": 0.3,
+   "end": 172.98,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 5,
+   "place": "kitchen",
+   "time": "morning",
+   "goal": "day one; the bottles go down the sink",
+   "start": 172.98,
+   "fadeIn": 0.3,
+   "end": 207.54,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 6,
+   "place": "kitchen",
+   "time": "morning",
+   "goal": "the clinic call; no school, so Jen has to leave Rosie with him",
+   "start": 207.54,
+   "fadeIn": 0.3,
+   "end": 250.7,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 7,
+   "place": "garage",
+   "time": "day",
+   "goal": "the tow truck under the tarp; Rosie helps",
+   "start": 250.7,
+   "fadeIn": 0.3,
+   "end": 288.42,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 8,
+   "place": "driveway",
+   "time": "day",
+   "goal": "Gloria comes to check on Rosie; her car dies",
+   "start": 288.42,
+   "fadeIn": 0.3,
+   "end": 311.946,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 9,
+   "place": "driveway",
+   "time": "day",
+   "goal": "the fix; the plant",
+   "start": 311.946,
+   "fadeIn": 0.3,
+   "end": 339.559,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 10,
+   "place": "kitchen",
+   "time": "night",
+   "goal": "Jen comes home to a fed, happy Rosie",
+   "start": 339.559,
+   "fadeIn": 0.3,
+   "end": 370.581,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 11,
+   "place": "kitchen",
+   "time": "night",
+   "goal": "Ray at the back door with a six-pack",
+   "start": 370.581,
+   "fadeIn": 0.3,
+   "end": 411.208,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 12,
+   "place": "hallway",
+   "time": "night",
+   "goal": "Ben patches the hole in the wall",
+   "start": 411.208,
+   "fadeIn": 0.3,
+   "end": 442.712,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 13,
+   "place": "kitchen",
+   "time": "morning",
+   "goal": "day two; the Child Services letter",
+   "start": 442.712,
+   "fadeIn": 0.3,
+   "end": 470.867,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 14,
+   "place": "garage",
+   "time": "day",
+   "goal": "Gloria is back, stunned, and pays",
+   "start": 470.867,
+   "fadeIn": 0.3,
+   "end": 499.262,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 15,
+   "place": "driveway",
+   "time": "night",
+   "goal": "Jen's car is fixed",
+   "start": 499.262,
+   "fadeIn": 0.3,
+   "end": 523.408,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 16,
+   "place": "kitchen",
+   "time": "morning",
+   "goal": "day three; the payoff on the phone",
+   "start": 523.408,
+   "fadeIn": 0.3,
+   "end": 557.423,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 17,
+   "place": "diner",
+   "time": "evening",
+   "goal": "Gloria's praise; coffee, not beer",
+   "start": 557.423,
+   "fadeIn": 0.3,
+   "end": 592.482,
+   "fadeOut": 0.5
+  },
+  {
+   "scene": 18,
+   "place": "driveway",
+   "time": "sunset",
+   "goal": "the sign is lit; the toy rolls; the suitcase stays; the callback",
+   "start": 592.482,
+   "fadeIn": 0.3,
+   "end": 637.537,
+   "fadeOut": 0.5
+  }
+ ]
+}

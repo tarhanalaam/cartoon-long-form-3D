@@ -1,0 +1,380 @@
+{
+ "jen_v3": {
+  "transcript": "He's awake, oh no, he's awake. Don't look at his hands, don't say a word. If she has one scratch, I'm calling the police. Three days ago, I told her daddy breaks things. He fixes things now.",
+  "missing": [],
+  "extra": [],
+  "dur": 19.76,
+  "wpm": 113,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[frightened] He's awake. Oh no. He's awake.",
+    "start": 0.0,
+    "end": 3.46,
+    "db": -15.3,
+    "pitch": 5.4,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[trembling voice] Don't look at his hands. Don't say a word.",
+    "start": 4.54,
+    "end": 7.88,
+    "db": -19.9,
+    "pitch": 2.7,
+    "rel_db": -4.6
+   },
+   {
+    "text": "[cold] If she has one scratch, I'm calling the police.",
+    "start": 8.58,
+    "end": 11.94,
+    "db": -20.0,
+    "pitch": 7.4,
+    "rel_db": -4.7
+   },
+   {
+    "text": "[tearful] Three days ago, I told her Daddy breaks things.",
+    "start": 13.3,
+    "end": 16.68,
+    "db": -17.2,
+    "pitch": 4.7,
+    "rel_db": -1.9
+   },
+   {
+    "text": "[whispers] He fixes things now.",
+    "start": 17.98,
+    "end": 19.68,
+    "db": -31.3,
+    "pitch": 4.1,
+    "rel_db": -16.0
+   }
+  ]
+ },
+ "jen_v4": {
+  "transcript": "He's awake! Oh no, he's awake! Don't look at his hands. Don't say a word. If she has one scratch, I'm calling the police. Three days ago, I told her daddy breaks things. He fixes things now.",
+  "missing": [],
+  "extra": [],
+  "dur": 15.04,
+  "wpm": 151,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[frightened] He's awake. Oh no. He's awake.",
+    "start": 0.0,
+    "end": 2.98,
+    "db": -23.5,
+    "pitch": 6.9,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[trembling voice] Don't look at his hands. Don't say a word.",
+    "start": 3.72,
+    "end": 6.6,
+    "db": -33.0,
+    "pitch": 6.1,
+    "rel_db": -9.5
+   },
+   {
+    "text": "[cold] If she has one scratch, I'm calling the police.",
+    "start": 7.14,
+    "end": 9.68,
+    "db": -24.0,
+    "pitch": 10.3,
+    "rel_db": -0.5
+   },
+   {
+    "text": "[tearful] Three days ago, I told her Daddy breaks things.",
+    "start": 10.24,
+    "end": 13.0,
+    "db": -30.8,
+    "pitch": 12.7,
+    "rel_db": -7.3
+   },
+   {
+    "text": "[whispers] He fixes things now.",
+    "start": 13.46,
+    "end": 14.74,
+    "db": -37.6,
+    "pitch": null,
+    "rel_db": -14.1
+   }
+  ]
+ },
+ "ben_v3": {
+  "transcript": "Yesterday I was Ben. 31. I fix engines, and I've never had a drink in my life. Frank. She's scared of Frank. And I'm Frank. I'm him. I'm the man my father was. I'm done, Ray. I'll pay the tab, but I'm done.",
+  "missing": [
+   "thirty",
+   "one"
+  ],
+  "extra": [
+   "31"
+  ],
+  "dur": 20.0,
+  "wpm": 133,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[stunned] Yesterday I was Ben. Thirty-one. I fix engines, and I've never had a drink in my life.",
+    "start": 0.0,
+    "end": 8.0,
+    "db": -21.3,
+    "pitch": 11.5,
+    "rel_db": -0.3
+   },
+   {
+    "text": "[quietly] Frank. She's scared of Frank. [voice breaking] And I'm Frank.",
+    "start": 8.98,
+    "end": 11.82,
+    "db": -21.0,
+    "pitch": 21.2,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[devastated] I'm him. I'm the man my father was.",
+    "start": 12.64,
+    "end": 15.62,
+    "db": -22.5,
+    "pitch": 9.6,
+    "rel_db": -1.5
+   },
+   {
+    "text": "[firmly] I'm done, Ray. I'll pay the tab. But I'm done.",
+    "start": 16.64,
+    "end": 19.8,
+    "db": -22.4,
+    "pitch": 31.7,
+    "rel_db": -1.4
+   }
+  ]
+ },
+ "ben_v4": {
+  "transcript": "Yesterday, I was Ben, 31. I fix engines, and I've never had a drink in my life. Frank, she's scared of Frank, and I'm Frank. I'm him. I'm the man my father was. I'm done, Ray. I'll pay the tab, but I'm done.",
+  "missing": [
+   "thirty",
+   "one"
+  ],
+  "extra": [
+   "31"
+  ],
+  "dur": 18.24,
+  "wpm": 147,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[stunned] Yesterday I was Ben. Thirty-one. I fix engines, and I've never had a drink in my life.",
+    "start": 0.0,
+    "end": 7.7,
+    "db": -26.0,
+    "pitch": 11.8,
+    "rel_db": -4.0
+   },
+   {
+    "text": "[quietly] Frank. She's scared of Frank. [voice breaking] And I'm Frank.",
+    "start": 8.26,
+    "end": 11.04,
+    "db": -28.5,
+    "pitch": 15.7,
+    "rel_db": -6.5
+   },
+   {
+    "text": "[devastated] I'm him. I'm the man my father was.",
+    "start": 11.7,
+    "end": 14.54,
+    "db": -22.0,
+    "pitch": 9.8,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[firmly] I'm done, Ray. I'll pay the tab. But I'm done.",
+    "start": 15.06,
+    "end": 18.0,
+    "db": -22.2,
+    "pitch": 14.2,
+    "rel_db": -0.2
+   }
+  ]
+ },
+ "rosie_v3": {
+  "transcript": "Mommy, is daddy mad again? Can I help? I know where the purple wrench is! It rolls! Mommy, daddy fixed my truck!",
+  "missing": [],
+  "extra": [],
+  "dur": 9.36,
+  "wpm": 149,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[whispers] Mommy\u2026 is Daddy mad again?",
+    "start": 0.0,
+    "end": 2.28,
+    "db": -23.5,
+    "pitch": 5.8,
+    "rel_db": -10.0
+   },
+   {
+    "text": "[excited] Can I help? I know where the purple wrench is!",
+    "start": 2.86,
+    "end": 5.18,
+    "db": -13.5,
+    "pitch": 9.1,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[delighted] It rolls! Mommy, Daddy fixed my truck!",
+    "start": 5.5,
+    "end": 8.86,
+    "db": -15.1,
+    "pitch": 9.5,
+    "rel_db": -1.6
+   }
+  ]
+ },
+ "rosie_v4": {
+  "transcript": "Mommy, is Daddy mad again? Can I help? I know where the purple wrench is! It rolls! Mommy, Daddy fixed my truck!",
+  "missing": [],
+  "extra": [],
+  "dur": 9.28,
+  "wpm": 151,
+  "lowp": [
+   "Daddy"
+  ],
+  "lines": [
+   {
+    "text": "[whispers] Mommy\u2026 is Daddy mad again?",
+    "start": 0.0,
+    "end": 2.44,
+    "db": -31.9,
+    "pitch": 8.2,
+    "rel_db": -16.8
+   },
+   {
+    "text": "[excited] Can I help? I know where the purple wrench is!",
+    "start": 2.94,
+    "end": 5.48,
+    "db": -16.1,
+    "pitch": 10.7,
+    "rel_db": -1.0
+   },
+   {
+    "text": "[delighted] It rolls! Mommy, Daddy fixed my truck!",
+    "start": 5.82,
+    "end": 8.76,
+    "db": -15.1,
+    "pitch": 9.5,
+    "rel_db": 0.0
+   }
+  ]
+ },
+ "gloria_v3": {
+  "transcript": "Frank Hale fixing something? I'll believe it when it runs. Jen, honey, whatever's gotten into him. You keep your eyes open.",
+  "missing": [],
+  "extra": [],
+  "dur": 10.4,
+  "wpm": 123,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[scoffing] Frank Hale fixing something? I'll believe it when it runs.",
+    "start": 0.0,
+    "end": 4.14,
+    "db": -21.3,
+    "pitch": 8.9,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[quietly] Jen, honey. Whatever's gotten into him\u2026 you keep your eyes open.",
+    "start": 5.54,
+    "end": 10.22,
+    "db": -30.6,
+    "pitch": 11.9,
+    "rel_db": -9.3
+   }
+  ]
+ },
+ "gloria_v4": {
+  "transcript": "Frank Hale fixing something? I'll believe it when it runs. Jen, honey, whatever's gotten into him, you keep your eyes open.",
+  "missing": [],
+  "extra": [],
+  "dur": 9.36,
+  "wpm": 140,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[scoffing] Frank Hale fixing something? I'll believe it when it runs.",
+    "start": 0.0,
+    "end": 4.28,
+    "db": -21.6,
+    "pitch": 14.9,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[quietly] Jen, honey. Whatever's gotten into him\u2026 you keep your eyes open.",
+    "start": 5.08,
+    "end": 9.02,
+    "db": -34.3,
+    "pitch": 5.9,
+    "rel_db": -12.7
+   }
+  ]
+ },
+ "ray_v3": {
+  "transcript": "You look like death, buddy. One cold one will fix that right up. Done? You? I'll give it a week.",
+  "missing": [
+   "one'll"
+  ],
+  "extra": [
+   "one",
+   "will"
+  ],
+  "dur": 9.84,
+  "wpm": 121,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[teasing] You look like death, buddy. One cold one'll fix that right up.",
+    "start": 0.0,
+    "end": 5.02,
+    "db": -16.5,
+    "pitch": 23.0,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[laughs] Done? You? [mocking] I'll give it a week.",
+    "start": 5.82,
+    "end": 9.46,
+    "db": -17.7,
+    "pitch": 20.1,
+    "rel_db": -1.2
+   }
+  ]
+ },
+ "ray_v4": {
+  "transcript": "You look like death, buddy. One cold one will fix that right up. Done? You? I'll give it a week.",
+  "missing": [
+   "one'll"
+  ],
+  "extra": [
+   "one",
+   "will"
+  ],
+  "dur": 8.16,
+  "wpm": 147,
+  "lowp": [],
+  "lines": [
+   {
+    "text": "[teasing] You look like death, buddy. One cold one'll fix that right up.",
+    "start": 0.0,
+    "end": 4.38,
+    "db": -22.4,
+    "pitch": 21.5,
+    "rel_db": 0.0
+   },
+   {
+    "text": "[laughs] Done? You? [mocking] I'll give it a week.",
+    "start": 5.2,
+    "end": 7.74,
+    "db": -23.0,
+    "pitch": 23.7,
+    "rel_db": -0.6
+   }
+  ]
+ }
+}

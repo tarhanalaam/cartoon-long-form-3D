@@ -1,0 +1,65 @@
+# ---------- Node / Remotion ----------
+node_modules/
+out/
+build/
+dist/
+.remotion/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+# Pillow installed for Blender's own Python (SKILL.md "Engine gotchas")
+models/*/bl/_pylib/
+
+# ---------- Blender ----------
+*.blend1
+*.blend2
+*.blend@
+
+# ---------- Episode folders ----------
+# Working files are never committed
+/video_*/tmp/
+/video_*/audio/_cache/
+# Finished films are over GitHub's 100 MB file limit: attach them to a GitHub Release
+/video_*/video_*.mp4
+
+# ---------- Built assets (rebuilt from the series code) ----------
+# The shared font in models/assets/fonts/ stays tracked
+/models/assets/*
+!/models/assets/fonts/
+
+# ---------- Secrets ----------
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+.claude/settings.local.json
+
+# ---------- Private notes (PC setup, account limits, results) ----------
+CLAUDE.local.md
+/private/
+
+# ---------- Logs ----------
+*.log
+
+# ---------- OS / editors ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

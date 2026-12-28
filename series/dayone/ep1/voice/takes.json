@@ -1,0 +1,56 @@
+{
+ "ben_thoughts_1": {
+  "kind": "block",
+  "generation_id": "MFRX8CHyp9WvYFk0acQn",
+  "model": "eleven_v4",
+  "dur": 133.04
+ },
+ "ben_thoughts_2": {
+  "kind": "block",
+  "generation_id": "CXf3YCJwyMNoL54RLgCO",
+  "model": "eleven_v4",
+  "dur": 40.96
+ },
+ "jen_thoughts_1": {
+  "kind": "block",
+  "generation_id": "dCUmfQETAjDJqUVowJBR",
+  "model": "eleven_v4",
+  "dur": 120.96
+ },
+ "rosie_said_1": {
+  "kind": "block",
+  "generation_id": "tXAEDH45TTx188q8WAM3",
+  "model": "eleven_v4",
+  "dur": 52.16
+ },
+ "jen_said_1": {
+  "kind": "block",
+  "generation_id": "9BPdAvmBdVdwG0r3L4Q8",
+  "model": "eleven_v4",
+  "dur": 31.2
+ },
+ "gloria_said_1": {
+  "kind": "block",
+  "generation_id": "juBgJe0WxC62s4Vhfb1z",
+  "model": "eleven_v4",
+  "dur": 58.32
+ },
+ "ray_said_1": {
+  "kind": "block",
+  "generation_id": "z8Ddpk330bk8Hxmsfu0c",
+  "model": "eleven_v4",
+  "dur": 18.08
+ },
+ "jen_thoughts_2": {
+  "kind": "block",
+  "generation_id": "d6ZQPGMVVLHVDoT3vCez",
+  "model": "eleven_v4",
+  "dur": 68.32
+ },
+ "ben_said_1": {
+  "kind": "block",
+  "generation_id": "zh2fPL4mpDBirvvf088s",
+  "model": "eleven_v4",
+  "dur": 101.76
+ }
+}

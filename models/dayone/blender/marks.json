@@ -1,0 +1,2238 @@
+{
+ "home": {
+  "rooms": {
+   "hallway": [
+    0.0,
+    -6.0,
+    4.6,
+    0.0
+   ],
+   "kitchen": [
+    4.74,
+    -11.0,
+    11.6,
+    0.0
+   ],
+   "rosie_room": [
+    -2.6,
+    -11.0,
+    2.4,
+    -6.14
+   ],
+   "bathroom": [
+    2.54,
+    -11.0,
+    4.6,
+    -6.14
+   ],
+   "garage": [
+    11.74,
+    -9.0,
+    18.4,
+    0.0
+   ],
+   "driveway": [
+    -8.0,
+    0.2,
+    26.0,
+    19.0
+   ]
+  },
+  "marks": {
+   "hallway.floor": {
+    "p": [
+     0.55,
+     0.0,
+     -2.25
+    ],
+    "yaw": 180,
+    "kind": "lie",
+    "head": [
+     0.55,
+     0.06,
+     -4.05
+    ],
+    "note": "Ben on the floor, head under the hole"
+   },
+   "hallway.jen": {
+    "p": [
+     1.35,
+     0.0,
+     -0.95
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "hallway.rosie_behind": {
+    "p": [
+     1.0,
+     0.0,
+     -0.38
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "hallway.window": {
+    "p": [
+     3.1,
+     0.0,
+     -0.6
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "hallway.patch": {
+    "p": [
+     0.62,
+     0.0,
+     -3.3
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "hallway.front_door": {
+    "p": [
+     1.18,
+     0.0,
+     -0.45
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "hallway.rosie_door": {
+    "p": [
+     0.9,
+     0.0,
+     -5.5
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "kitchen.couch": {
+    "p": [
+     8.2,
+     0.0,
+     -1.08
+    ],
+    "yaw": 180,
+    "kind": "sit",
+    "seat": 0.45
+   },
+   "kitchen.couch_l": {
+    "p": [
+     7.55,
+     0.0,
+     -1.08
+    ],
+    "yaw": 180,
+    "kind": "sit",
+    "seat": 0.45
+   },
+   "kitchen.recliner": {
+    "p": [
+     6.31,
+     0.0,
+     -1.61
+    ],
+    "yaw": 140,
+    "kind": "sit",
+    "seat": 0.45
+   },
+   "kitchen.living_window": {
+    "p": [
+     9.2,
+     0.0,
+     -0.9
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "kitchen.sink": {
+    "p": [
+     7.5,
+     0.0,
+     -10.05
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "kitchen.counter": {
+    "p": [
+     5.75,
+     0.0,
+     -8.5
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "kitchen.fridge": {
+    "p": [
+     5.2,
+     0.0,
+     -9.8
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "kitchen.table_ben": {
+    "p": [
+     8.0,
+     0.0,
+     -8.42
+    ],
+    "yaw": 0,
+    "kind": "sit",
+    "seat": 0.47
+   },
+   "kitchen.table_jen": {
+    "p": [
+     7.12,
+     0.0,
+     -7.9
+    ],
+    "yaw": 90,
+    "kind": "sit",
+    "seat": 0.47
+   },
+   "kitchen.table_rosie": {
+    "p": [
+     8.88,
+     0.0,
+     -7.9
+    ],
+    "yaw": -90,
+    "kind": "sit",
+    "seat": 0.47
+   },
+   "kitchen.back_door": {
+    "p": [
+     10.8,
+     0.0,
+     -9.85
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "kitchen.back_door_out": {
+    "p": [
+     10.8,
+     -0.02,
+     -11.75
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "rosie_room.bed": {
+    "p": [
+     0.86,
+     0.0,
+     -9.75
+    ],
+    "yaw": -90,
+    "kind": "sit",
+    "seat": 0.46
+   },
+   "rosie_room.bed_lie": {
+    "p": [
+     1.4,
+     0.47,
+     -10.05
+    ],
+    "yaw": 180,
+    "kind": "lie",
+    "head": [
+     1.4,
+     0.55,
+     -10.65
+    ]
+   },
+   "rosie_room.chair": {
+    "p": [
+     -1.68,
+     0.0,
+     -8.9
+    ],
+    "yaw": -90,
+    "kind": "sit",
+    "seat": 0.36
+   },
+   "rosie_room.closet": {
+    "p": [
+     1.35,
+     0.0,
+     -7.95
+    ],
+    "yaw": 90,
+    "kind": "stand"
+   },
+   "rosie_room.door": {
+    "p": [
+     0.9,
+     0.0,
+     -6.75
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "bathroom.mirror": {
+    "p": [
+     3.6,
+     0.0,
+     -10.05
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "garage.truck_front": {
+    "p": [
+     16.1,
+     0.0,
+     -1.35
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "garage.bench": {
+    "p": [
+     12.95,
+     0.0,
+     -5.2
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "garage.tarp": {
+    "p": [
+     14.55,
+     0.0,
+     -4.6
+    ],
+    "yaw": 90,
+    "kind": "stand"
+   },
+   "garage.rosie_tools": {
+    "p": [
+     13.25,
+     0.0,
+     -2.55
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "garage.side_door": {
+    "p": [
+     12.35,
+     0.0,
+     -7.2
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "garage.sign_floor": {
+    "p": [
+     13.05,
+     0.0,
+     -6.0
+    ],
+    "yaw": 90,
+    "kind": "stand"
+   },
+   "garage.door_in": {
+    "p": [
+     14.2,
+     0.0,
+     -0.7
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "driveway.gloria_car": {
+    "p": [
+     13.3,
+     0.0,
+     3.25
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "driveway.gloria_side": {
+    "p": [
+     12.05,
+     0.0,
+     4.7
+    ],
+    "yaw": 90,
+    "kind": "stand"
+   },
+   "driveway.jen_car": {
+    "p": [
+     16.7,
+     0.0,
+     2.25
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "driveway.jen_door": {
+    "p": [
+     17.75,
+     0.0,
+     4.2
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "driveway.curb": {
+    "p": [
+     14.2,
+     0.0,
+     9.9
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "driveway.sign_mount": {
+    "p": [
+     15.05,
+     0.0,
+     2.2
+    ],
+    "yaw": 180,
+    "kind": "stand"
+   },
+   "driveway.garage_door": {
+    "p": [
+     15.0,
+     0.0,
+     0.8
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "hallway.cam": {
+    "p": [
+     5.45,
+     1.3,
+     -2.85
+    ],
+    "look": [
+     0.8,
+     0.62,
+     -2.45
+    ],
+    "fov": 40,
+    "note": "the opening wide, from the living through the opening",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 2.743
+   },
+   "hallway.cam_rev": {
+    "p": [
+     0.55,
+     1.6,
+     -5.55
+    ],
+    "look": [
+     1.7,
+     1.0,
+     -0.4
+    ],
+    "fov": 55,
+    "note": "from the north-west corner toward the front door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.091
+   },
+   "hallway.cam_jen": {
+    "p": [
+     2.7,
+     1.5,
+     -2.7
+    ],
+    "look": [
+     1.2,
+     1.45,
+     -0.55
+    ],
+    "fov": 34,
+    "note": "single: Jen by the front door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 2.592
+   },
+   "hallway.cam_ben": {
+    "p": [
+     2.1,
+     0.95,
+     -1.7
+    ],
+    "look": [
+     0.7,
+     0.35,
+     -3.2
+    ],
+    "fov": 40,
+    "note": "single: Ben on the floor under the hole",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.605
+   },
+   "hallway.cam_patch": {
+    "p": [
+     1.7,
+     1.5,
+     -2.3
+    ],
+    "look": [
+     0.0,
+     1.2,
+     -3.3
+    ],
+    "fov": 40,
+    "note": "Ben facing the hole",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.702
+   },
+   "hallway.cam_hole": {
+    "p": [
+     0.66,
+     1.36,
+     -2.72
+    ],
+    "look": [
+     0.0,
+     1.18,
+     -3.3
+    ],
+    "fov": 30,
+    "note": "insert: the hole (and later the patch)",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.687
+   },
+   "hallway.cam_window": {
+    "p": [
+     3.1,
+     1.6,
+     -0.95
+    ],
+    "look": [
+     3.1,
+     1.55,
+     0.0
+    ],
+    "fov": 30,
+    "note": "the dark window: Ben's reflection ECU",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.021
+   },
+   "kitchen.cam": {
+    "p": [
+     11.1,
+     1.65,
+     -1.25
+    ],
+    "look": [
+     7.0,
+     1.1,
+     -9.5
+    ],
+    "fov": 52,
+    "note": "living -> kitchen wide",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.06
+   },
+   "kitchen.cam_rev": {
+    "p": [
+     10.9,
+     1.6,
+     -10.4
+    ],
+    "look": [
+     6.6,
+     0.9,
+     -6.4
+    ],
+    "fov": 52,
+    "note": "from the back door corner toward the living",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.568
+   },
+   "kitchen.cam_side": {
+    "p": [
+     9.7,
+     1.45,
+     -6.9
+    ],
+    "look": [
+     5.2,
+     1.15,
+     -9.1
+    ],
+    "fov": 46,
+    "note": "the fridge and side counter",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.164
+   },
+   "kitchen.cam_table": {
+    "p": [
+     9.6,
+     1.3,
+     -6.7
+    ],
+    "look": [
+     7.7,
+     0.95,
+     -8.3
+    ],
+    "fov": 40,
+    "note": "single/two-shot at the table",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.236
+   },
+   "kitchen.cam_living": {
+    "p": [
+     10.5,
+     1.55,
+     -5.05
+    ],
+    "look": [
+     7.6,
+     0.95,
+     -0.6
+    ],
+    "fov": 42,
+    "note": "the living: couch, big window",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 3.337
+   },
+   "kitchen.cam_sink": {
+    "fov": 36,
+    "note": "insert: dirty dishes",
+    "p": [
+     7.4766,
+     1.3892,
+     -10.2042
+    ],
+    "look": [
+     7.4766,
+     0.8318,
+     -10.706
+    ],
+    "target": "kit.sink",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.514
+   },
+   "kitchen.cam_calendar": {
+    "fov": 34,
+    "note": "insert: the sober calendar (day pages)",
+    "p": [
+     5.22,
+     0.9032,
+     -9.67
+    ],
+    "look": [
+     5.22,
+     0.86,
+     -10.2885
+    ],
+    "target": "dyn_calendar_day1",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.62
+   },
+   "kitchen.cam_notice": {
+    "fov": 34,
+    "note": "insert: the bank notice",
+    "p": [
+     5.2947,
+     1.3647,
+     -9.0
+    ],
+    "look": [
+     5.06,
+     0.9232,
+     -9.0
+    ],
+    "target": "dyn_notice",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.453
+   },
+   "kitchen.cam_leaflet": {
+    "fov": 32,
+    "note": "insert: the clinic leaflet",
+    "p": [
+     5.3313,
+     1.3201,
+     -8.7
+    ],
+    "look": [
+     5.12,
+     0.9228,
+     -8.7
+    ],
+    "target": "dyn_leaflet",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.409
+   },
+   "kitchen.cam_cereal": {
+    "fov": 34,
+    "note": "insert: the cereal shelf (bottles behind)",
+    "p": [
+     5.8529,
+     1.6641,
+     -8.63
+    ],
+    "look": [
+     4.9578,
+     1.57,
+     -8.63
+    ],
+    "target": "kit.cereal1",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.828
+   },
+   "kitchen.cam_letter": {
+    "fov": 34,
+    "note": "insert: the Child Services letter",
+    "p": [
+     7.7,
+     1.2047,
+     -7.4053
+    ],
+    "look": [
+     7.7,
+     0.7632,
+     -7.64
+    ],
+    "target": "dyn_letter",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.453
+   },
+   "kitchen.cam_pills": {
+    "fov": 30,
+    "note": "insert: the pill bottle",
+    "p": [
+     5.3086,
+     1.2323,
+     -8.4
+    ],
+    "look": [
+     4.94,
+     0.9742,
+     -8.4
+    ],
+    "target": "dyn_pill_bottle",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.408
+   },
+   "rosie_room.cam": {
+    "p": [
+     1.15,
+     1.45,
+     -6.45
+    ],
+    "look": [
+     -0.4,
+     0.75,
+     -9.9
+    ],
+    "fov": 58,
+    "note": "wide from the door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.895
+   },
+   "rosie_room.cam_rev": {
+    "p": [
+     -1.85,
+     1.5,
+     -9.95
+    ],
+    "look": [
+     1.6,
+     0.75,
+     -7.4
+    ],
+    "fov": 58,
+    "note": "reverse: from the desk toward the door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.048
+   },
+   "rosie_room.cam_bed": {
+    "p": [
+     -0.25,
+     1.2,
+     -9.0
+    ],
+    "look": [
+     1.2,
+     0.7,
+     -10.2
+    ],
+    "fov": 42,
+    "note": "single at the bed",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.318
+   },
+   "rosie_room.cam_door": {
+    "p": [
+     0.3,
+     1.35,
+     -10.2
+    ],
+    "look": [
+     0.9,
+     1.25,
+     -6.4
+    ],
+    "fov": 45,
+    "note": "the door from the bed",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 2.277
+   },
+   "rosie_room.cam_suitcase": {
+    "fov": 40,
+    "show": [
+     "closet_door"
+    ],
+    "dyn": {
+     "closet_door": 95
+    },
+    "note": "insert: the suitcase in the open closet",
+    "p": [
+     1.1969,
+     0.5649,
+     -8.1733
+    ],
+    "look": [
+     2.0357,
+     0.1189,
+     -8.1733
+    ],
+    "target": "dyn_suitcase",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.725
+   },
+   "rosie_room.cam_toy": {
+    "fov": 38,
+    "note": "insert: the toy truck + the loose wheel",
+    "p": [
+     -0.799,
+     0.4372,
+     -8.1497
+    ],
+    "look": [
+     -0.5533,
+     0.0931,
+     -8.5753
+    ],
+    "target": "dyn_toy_truck",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.503
+   },
+   "bathroom.cam": {
+    "p": [
+     3.75,
+     1.55,
+     -6.45
+    ],
+    "look": [
+     3.45,
+     1.05,
+     -10.6
+    ],
+    "fov": 58,
+    "note": "wide from the door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.186
+   },
+   "bathroom.cam_mirror": {
+    "p": [
+     3.75,
+     1.65,
+     -9.35
+    ],
+    "look": [
+     3.6,
+     1.55,
+     -11.0
+    ],
+    "fov": 40,
+    "note": "over the shoulder into the mirror",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.63
+   },
+   "bathroom.cam_rev": {
+    "p": [
+     3.95,
+     1.6,
+     -10.45
+    ],
+    "look": [
+     3.6,
+     1.2,
+     -6.2
+    ],
+    "fov": 62,
+    "note": "reverse toward the door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.968
+   },
+   "bathroom.cam_tub": {
+    "p": [
+     4.25,
+     1.4,
+     -6.9
+    ],
+    "look": [
+     2.95,
+     0.6,
+     -8.8
+    ],
+    "fov": 50,
+    "note": "the tub corner",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.769
+   },
+   "garage.cam": {
+    "p": [
+     13.0,
+     1.6,
+     -0.6
+    ],
+    "look": [
+     14.6,
+     1.1,
+     -6.2
+    ],
+    "fov": 55,
+    "note": "wide from inside the roll-up door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.813
+   },
+   "garage.cam_rev": {
+    "p": [
+     12.4,
+     1.65,
+     -8.3
+    ],
+    "look": [
+     15.2,
+     1.0,
+     -0.8
+    ],
+    "fov": 58,
+    "note": "reverse from the side door toward the roll-up door",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.532
+   },
+   "garage.cam_bench": {
+    "p": [
+     14.35,
+     1.5,
+     -3.5
+    ],
+    "look": [
+     12.2,
+     1.1,
+     -5.6
+    ],
+    "fov": 45,
+    "note": "the bench and the tool wall",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 2.03
+   },
+   "garage.cam_truck": {
+    "p": [
+     13.9,
+     1.4,
+     -0.5
+    ],
+    "look": [
+     16.1,
+     1.1,
+     -1.85
+    ],
+    "fov": 45,
+    "note": "the truck's front",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 2.157
+   },
+   "garage.cam_engine": {
+    "p": [
+     16.1,
+     2.05,
+     -1.05
+    ],
+    "look": [
+     16.1,
+     0.95,
+     -2.9
+    ],
+    "fov": 45,
+    "hide": [
+     "tarp"
+    ],
+    "dyn": {
+     "truck_hood": 55
+    },
+    "note": "insert: the tow truck's engine (hood open)",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.429
+   },
+   "garage.cam_sign": {
+    "fov": 45,
+    "note": "insert: the HALE AUTO sign face-down",
+    "p": [
+     14.5979,
+     1.4096,
+     -6.0
+    ],
+    "look": [
+     13.75,
+     0.0527,
+     -6.0
+    ],
+    "target": "dyn_sign_floor",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.429
+   },
+   "garage.cam_tools": {
+    "p": [
+     13.4,
+     1.55,
+     -5.0
+    ],
+    "look": [
+     11.76,
+     1.6,
+     -5.1
+    ],
+    "fov": 50,
+    "note": "insert: the tool wall",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.43
+   },
+   "garage.cam_photo": {
+    "fov": 28,
+    "note": "insert: the old photo of the garage",
+    "p": [
+     12.2193,
+     1.4532,
+     -3.7355
+    ],
+    "look": [
+     11.771,
+     1.414,
+     -3.7355
+    ],
+    "target": "gar.photo",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.38
+   },
+   "garage.cam_rosie_tools": {
+    "fov": 36,
+    "note": "insert: Rosie's purple wrench",
+    "p": [
+     12.9727,
+     0.692,
+     -2.4994
+    ],
+    "look": [
+     12.5747,
+     0.3063,
+     -2.7292
+    ],
+    "target": "dyn_wrench",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.471
+   },
+   "driveway.cam": {
+    "p": [
+     12.6,
+     1.55,
+     11.6
+    ],
+    "look": [
+     15.2,
+     1.5,
+     1.0
+    ],
+    "fov": 50,
+    "note": "from the street: garage, sign mount, cars",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 3.407
+   },
+   "driveway.cam_rev": {
+    "p": [
+     15.0,
+     1.6,
+     0.9
+    ],
+    "look": [
+     14.0,
+     1.0,
+     10.0
+    ],
+    "fov": 55,
+    "note": "from the garage door toward the street",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 2.31
+   },
+   "driveway.cam_gloria": {
+    "p": [
+     11.4,
+     1.45,
+     2.8
+    ],
+    "look": [
+     13.3,
+     1.0,
+     4.7
+    ],
+    "fov": 42,
+    "note": "Gloria's car, Ben at its nose",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.432
+   },
+   "driveway.cam_jen": {
+    "p": [
+     18.9,
+     1.45,
+     2.4
+    ],
+    "look": [
+     16.75,
+     1.0,
+     4.0
+    ],
+    "fov": 42,
+    "note": "Jen's car",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.51
+   },
+   "driveway.cam_sign_lit": {
+    "p": [
+     15.05,
+     1.6,
+     6.2
+    ],
+    "look": [
+     15.05,
+     3.9,
+     0.5
+    ],
+    "fov": 34,
+    "show": [
+     "sign_wall"
+    ],
+    "lights": {
+     "sign_glow": 1.0
+    },
+    "note": "insert: the lit HALE AUTO sign",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 6.098
+   },
+   "driveway.cam_car_engine": {
+    "p": [
+     13.3,
+     1.85,
+     2.55
+    ],
+    "look": [
+     13.3,
+     0.75,
+     4.35
+    ],
+    "fov": 45,
+    "dyn": {
+     "gloria_car_hood": 55
+    },
+    "note": "insert: Gloria's engine (hood open)",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.503
+   },
+   "driveway.cam_jen_engine": {
+    "p": [
+     16.75,
+     1.8,
+     1.7
+    ],
+    "look": [
+     16.75,
+     0.72,
+     3.4
+    ],
+    "fov": 45,
+    "dyn": {
+     "jen_car_hood": 55
+    },
+    "note": "insert: Jen's engine (hood open)",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.514
+   },
+   "driveway.cam_number": {
+    "p": [
+     2.3,
+     1.2,
+     8.75
+    ],
+    "look": [
+     2.3,
+     1.08,
+     9.85
+    ],
+    "fov": 30,
+    "note": "insert: the house number on the mailbox",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.851
+   }
+  },
+  "spots": {
+   "back_door": [
+    11.24,
+    0.0,
+    -11.1
+   ],
+   "bath_door": [
+    4.11,
+    0.0,
+    -6.07
+   ],
+   "bottle_1": [
+    7.95,
+    0.42,
+    -2.12
+   ],
+   "bottle_2": [
+    9.5,
+    0.0,
+    -1.2
+   ],
+   "bottle_3": [
+    4.81,
+    1.42,
+    -8.83
+   ],
+   "bottle_4": [
+    4.81,
+    1.42,
+    -8.6
+   ],
+   "bottle_5": [
+    4.81,
+    1.42,
+    -8.43
+   ],
+   "bottle_6": [
+    0.95,
+    0.0,
+    -2.15
+   ],
+   "calendar_day1": [
+    5.22,
+    0.86,
+    -10.2885
+   ],
+   "calendar_day2": [
+    5.22,
+    0.86,
+    -10.2885
+   ],
+   "calendar_day3": [
+    5.22,
+    0.86,
+    -10.2885
+   ],
+   "closet_door": [
+    1.84,
+    0.02,
+    -8.58
+   ],
+   "front_door": [
+    0.71,
+    0.0,
+    0.1
+   ],
+   "garage_door": [
+    15.1,
+    0.0,
+    0.1
+   ],
+   "gloria_car": [
+    13.3,
+    0.0,
+    5.75
+   ],
+   "gloria_car_hood": [
+    13.3,
+    0.934,
+    4.96
+   ],
+   "hole_debris": [
+    0.0,
+    0.0,
+    -3.3
+   ],
+   "hole_patch": [
+    0.0,
+    1.18,
+    -3.3
+   ],
+   "jen_car": [
+    16.75,
+    0.0,
+    4.55
+   ],
+   "jen_car_hood": [
+    16.75,
+    0.884,
+    3.86
+   ],
+   "keys": [
+    0.2,
+    0.84,
+    -1.03
+   ],
+   "leaflet": [
+    5.12,
+    0.9196,
+    -8.7
+   ],
+   "letter": [
+    7.7,
+    0.76,
+    -7.64
+   ],
+   "notice": [
+    5.06,
+    0.92,
+    -9.0
+   ],
+   "pill_bottle": [
+    4.94,
+    0.92,
+    -8.4
+   ],
+   "plate_1": [
+    8.0,
+    0.76,
+    -8.14
+   ],
+   "plate_2": [
+    7.58,
+    0.76,
+    -7.9
+   ],
+   "plate_3": [
+    8.42,
+    0.76,
+    -7.9
+   ],
+   "rosie_door": [
+    0.46,
+    0.0,
+    -6.07
+   ],
+   "side_door": [
+    11.67,
+    0.0,
+    -8.64
+   ],
+   "sign_floor": [
+    13.75,
+    0.0,
+    -6.0
+   ],
+   "sign_wall": [
+    15.05,
+    3.9,
+    0.5
+   ],
+   "sixpack": [
+    5.04,
+    0.92,
+    -8.0
+   ],
+   "suitcase": [
+    2.1,
+    0.02,
+    -8.17
+   ],
+   "suitcase_lid": [
+    2.29,
+    0.12,
+    -8.17
+   ],
+   "tarp": [
+    16.1,
+    0.0,
+    -5.1
+   ],
+   "tarp_pile": [
+    17.85,
+    0.0,
+    -2.9
+   ],
+   "toy_truck": [
+    -0.55,
+    0.0,
+    -8.55
+   ],
+   "toy_wheel": [
+    -0.12,
+    0.0,
+    -8.2
+   ],
+   "truck": [
+    16.1,
+    0.0,
+    -5.1
+   ],
+   "truck_hood": [
+    16.1,
+    1.424,
+    -4.14
+   ],
+   "wallet": [
+    0.22,
+    0.8,
+    -1.32
+   ],
+   "wrench": [
+    12.6,
+    0.302,
+    -2.72
+   ]
+  },
+  "dyns": {
+   "back_door": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "open_sign": 1.0,
+    "open_max": 95.0,
+    "parent": null,
+    "motion": "rot"
+   },
+   "bath_door": {
+    "room": "hallway",
+    "rest_hidden": false,
+    "open_sign": -1.0,
+    "open_max": 95.0,
+    "parent": null,
+    "motion": "rot"
+   },
+   "bottle_1": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "bottle_2": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "bottle_3": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "bottle_4": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "bottle_5": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "bottle_6": {
+    "room": "hallway",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "calendar_day1": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "calendar_day2": {
+    "room": "kitchen",
+    "rest_hidden": true,
+    "parent": null,
+    "motion": "prop"
+   },
+   "calendar_day3": {
+    "room": "kitchen",
+    "rest_hidden": true,
+    "parent": null,
+    "motion": "prop"
+   },
+   "closet_door": {
+    "room": "rosie_room",
+    "rest_hidden": false,
+    "open_sign": -1,
+    "open_max": 100,
+    "parent": null,
+    "motion": "rot"
+   },
+   "front_door": {
+    "room": "hallway",
+    "rest_hidden": false,
+    "open_sign": 1.0,
+    "open_max": 95.0,
+    "parent": null,
+    "motion": "rot"
+   },
+   "garage_door": {
+    "room": "garage",
+    "rest_hidden": false,
+    "open_max": 2.85,
+    "parent": null,
+    "motion": "lift"
+   },
+   "gloria_car": {
+    "room": "driveway",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "gloria_car_hood": {
+    "room": "driveway",
+    "rest_hidden": false,
+    "axis": "x",
+    "open_sign": -1.0,
+    "open_max": 60.0,
+    "parent": "gloria_car",
+    "motion": "rot"
+   },
+   "hole_debris": {
+    "room": "hallway",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "hole_patch": {
+    "room": "hallway",
+    "rest_hidden": true,
+    "parent": null,
+    "motion": "prop"
+   },
+   "jen_car": {
+    "room": "driveway",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "jen_car_hood": {
+    "room": "driveway",
+    "rest_hidden": false,
+    "axis": "x",
+    "open_sign": -1.0,
+    "open_max": 60.0,
+    "parent": "jen_car",
+    "motion": "rot"
+   },
+   "keys": {
+    "room": "hallway",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "leaflet": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "letter": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "notice": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "pill_bottle": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "plate_1": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "plate_2": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "plate_3": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "rosie_door": {
+    "room": "hallway",
+    "rest_hidden": false,
+    "open_sign": 1.0,
+    "open_max": 95.0,
+    "parent": null,
+    "motion": "rot"
+   },
+   "side_door": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "open_sign": 1.0,
+    "open_max": 95.0,
+    "parent": null,
+    "motion": "rot"
+   },
+   "sign_floor": {
+    "room": "garage",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "sign_wall": {
+    "room": "driveway",
+    "rest_hidden": true,
+    "parent": null,
+    "motion": "prop"
+   },
+   "sixpack": {
+    "room": "kitchen",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "suitcase": {
+    "room": "rosie_room",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "suitcase_lid": {
+    "room": "rosie_room",
+    "rest_hidden": false,
+    "axis": "x",
+    "open_max": 100,
+    "parent": "suitcase",
+    "motion": "rot"
+   },
+   "tarp": {
+    "room": "garage",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "tarp_pile": {
+    "room": "garage",
+    "rest_hidden": true,
+    "parent": null,
+    "motion": "prop"
+   },
+   "toy_truck": {
+    "room": "rosie_room",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "toy_wheel": {
+    "room": "rosie_room",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "truck": {
+    "room": "garage",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "truck_hood": {
+    "room": "garage",
+    "rest_hidden": false,
+    "axis": "x",
+    "open_sign": -1.0,
+    "open_max": 60.0,
+    "parent": "truck",
+    "motion": "rot"
+   },
+   "wallet": {
+    "room": "hallway",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "wrench": {
+    "room": "garage",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   }
+  },
+  "lights": {
+   "bath_mirror": {
+    "night": 1.0,
+    "morning": 0.6,
+    "day": 0.0,
+    "sunset": 0.8,
+    "diner": 0.0
+   },
+   "closet_light": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   },
+   "fridge_glow": {
+    "night": 0.8,
+    "morning": 0.25,
+    "day": 0.0,
+    "sunset": 0.4,
+    "diner": 0.0
+   },
+   "garage_lamp": {
+    "night": 1.0,
+    "morning": 0.7,
+    "day": 0.7,
+    "sunset": 0.9,
+    "diner": 0.0
+   },
+   "garage_tubes": {
+    "night": 0.0,
+    "morning": 0.8,
+    "day": 0.8,
+    "sunset": 0.0,
+    "diner": 0.0
+   },
+   "gloria_car_lights": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   },
+   "hall_bulb": {
+    "night": 1.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.7,
+    "diner": 0.0
+   },
+   "jen_car_lights": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   },
+   "kitchen_pendant": {
+    "night": 1.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.6,
+    "diner": 0.0
+   },
+   "living_ceiling": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   },
+   "living_lamp": {
+    "night": 1.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 1.0,
+    "diner": 0.0
+   },
+   "porch_light": {
+    "night": 1.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.5,
+    "diner": 0.0
+   },
+   "rosie_nightlight": {
+    "night": 1.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.5,
+    "diner": 0.0
+   },
+   "sign_glow": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   },
+   "street_lamp": {
+    "night": 1.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.8,
+    "diner": 0.0
+   },
+   "truck_lights": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   }
+  }
+ },
+ "diner": {
+  "rooms": {
+   "diner": [
+    194.0,
+    -6.0,
+    206.0,
+    2.0
+   ]
+  },
+  "marks": {
+   "diner.booth_ben": {
+    "p": [
+     198.42,
+     0.0,
+     1.35
+    ],
+    "yaw": 90,
+    "kind": "sit",
+    "seat": 0.46
+   },
+   "diner.booth_jen": {
+    "p": [
+     199.28,
+     0.0,
+     1.0
+    ],
+    "yaw": -90,
+    "kind": "sit",
+    "seat": 0.46
+   },
+   "diner.booth_rosie": {
+    "p": [
+     199.28,
+     0.0,
+     1.62
+    ],
+    "yaw": -90,
+    "kind": "sit",
+    "seat": 0.46
+   },
+   "diner.gloria_booth": {
+    "p": [
+     198.85,
+     0.0,
+     0.3
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "diner.counter_gloria": {
+    "p": [
+     200.4,
+     0.0,
+     -4.85
+    ],
+    "yaw": 0,
+    "kind": "stand"
+   },
+   "diner.extra_1": {
+    "p": [
+     197.4,
+     0.0,
+     -3.42
+    ],
+    "yaw": 180,
+    "kind": "sit",
+    "seat": 0.76
+   },
+   "diner.extra_2": {
+    "p": [
+     201.4,
+     0.0,
+     -3.42
+    ],
+    "yaw": 180,
+    "kind": "sit",
+    "seat": 0.76
+   },
+   "diner.extra_3": {
+    "p": [
+     204.07,
+     0.0,
+     1.3
+    ],
+    "yaw": 90,
+    "kind": "sit",
+    "seat": 0.46
+   },
+   "diner.door": {
+    "p": [
+     205.3,
+     0.0,
+     -1.0
+    ],
+    "yaw": -90,
+    "kind": "stand"
+   },
+   "diner.cam": {
+    "p": [
+     205.2,
+     1.6,
+     -3.0
+    ],
+    "look": [
+     198.0,
+     1.0,
+     1.2
+    ],
+    "fov": 55,
+    "note": "wide from the counter end",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.946
+   },
+   "diner.cam_rev": {
+    "p": [
+     200.0,
+     1.6,
+     1.4
+    ],
+    "look": [
+     200.0,
+     1.45,
+     -6.0
+    ],
+    "fov": 60,
+    "note": "reverse: counter, menu, GLORIA'S DINER",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 3.092
+   },
+   "diner.cam_booth": {
+    "p": [
+     197.75,
+     1.2,
+     0.15
+    ],
+    "look": [
+     199.5,
+     0.85,
+     1.6
+    ],
+    "fov": 48,
+    "note": "the family's booth (Jen + Rosie side)",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.554
+   },
+   "diner.cam_booth_rev": {
+    "p": [
+     200.0,
+     1.2,
+     0.2
+    ],
+    "look": [
+     198.3,
+     0.85,
+     1.5
+    ],
+    "fov": 48,
+    "note": "the family's booth (Ben's side)",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.507
+   },
+   "diner.cam_counter": {
+    "p": [
+     201.6,
+     1.5,
+     -2.2
+    ],
+    "look": [
+     200.2,
+     1.3,
+     -5.0
+    ],
+    "fov": 45,
+    "note": "Gloria behind the counter",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 1.699
+   },
+   "diner.cam_mug": {
+    "fov": 30,
+    "note": "insert: Ben's coffee, not beer",
+    "p": [
+     198.363,
+     1.0458,
+     1.4457
+    ],
+    "look": [
+     198.6468,
+     0.8164,
+     1.2819
+    ],
+    "target": "dyn_mug_ben",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.339
+   },
+   "diner.cam_pancakes": {
+    "fov": 32,
+    "note": "insert: Rosie's giant pancake",
+    "p": [
+     198.702,
+     1.1215,
+     1.4085
+    ],
+    "look": [
+     199.0005,
+     0.8322,
+     1.5809
+    ],
+    "target": "dyn_pancakes",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 0.333
+   },
+   "diner.cam_menu": {
+    "p": [
+     203.8,
+     1.7,
+     -3.0
+    ],
+    "look": [
+     203.8,
+     2.25,
+     -6.0
+    ],
+    "fov": 40,
+    "note": "insert: the menu board",
+    "kind": "cam",
+    "check": "OK",
+    "near_m": 2.674
+   }
+  },
+  "spots": {
+   "diner_car_a": [
+    198.0,
+    -0.15,
+    6.15
+   ],
+   "diner_car_b": [
+    203.3,
+    -0.15,
+    6.1
+   ],
+   "diner_door": [
+    206.1,
+    0.0,
+    -0.51
+   ],
+   "dst.car_a_hood": [
+    198.79,
+    0.784,
+    6.15
+   ],
+   "dst.car_b_hood": [
+    203.99,
+    0.734,
+    6.1
+   ],
+   "mug_ben": [
+    198.65,
+    0.755,
+    1.3
+   ],
+   "pancakes": [
+    199.0,
+    0.755,
+    1.58
+   ]
+  },
+  "dyns": {
+   "diner_car_a": {
+    "room": "diner_street",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "diner_car_b": {
+    "room": "diner_street",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "diner_door": {
+    "room": "diner",
+    "rest_hidden": false,
+    "open_sign": 1.0,
+    "open_max": 95.0,
+    "parent": null,
+    "motion": "rot"
+   },
+   "dst.car_a_hood": {
+    "room": "diner_street",
+    "rest_hidden": false,
+    "axis": "x",
+    "open_sign": -1.0,
+    "open_max": 60.0,
+    "parent": "diner_car_a",
+    "motion": "rot"
+   },
+   "dst.car_b_hood": {
+    "room": "diner_street",
+    "rest_hidden": false,
+    "axis": "x",
+    "open_sign": -1.0,
+    "open_max": 60.0,
+    "parent": "diner_car_b",
+    "motion": "rot"
+   },
+   "mug_ben": {
+    "room": "diner",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   },
+   "pancakes": {
+    "room": "diner",
+    "rest_hidden": false,
+    "parent": null,
+    "motion": "prop"
+   }
+  },
+  "lights": {
+   "diner_backbar": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 1.0
+   },
+   "diner_kitchen": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 1.0
+   },
+   "diner_panels": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 1.0
+   },
+   "diner_panels_b": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 1.0
+   },
+   "diner_panels_c": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 1.0
+   },
+   "diner_pendants": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 1.0
+   },
+   "diner_street": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 1.0
+   },
+   "dst.car_a_lights": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   },
+   "dst.car_b_lights": {
+    "night": 0.0,
+    "morning": 0.0,
+    "day": 0.0,
+    "sunset": 0.0,
+    "diner": 0.0
+   }
+  }
+ }
+}
